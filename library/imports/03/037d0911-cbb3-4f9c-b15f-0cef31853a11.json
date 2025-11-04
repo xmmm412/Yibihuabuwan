@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "choose_home",
+    "texture": "f5a48575-9900-4c86-9c78-59b39cb68c51",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      50,
+      47
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      50,
+      47
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

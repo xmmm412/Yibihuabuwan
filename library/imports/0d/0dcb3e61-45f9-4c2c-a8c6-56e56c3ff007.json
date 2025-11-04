@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "clamp1",
+    "texture": "8fcb9a11-b4b9-4647-a9fe-5f5d2ef7e533",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      57,
+      736
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      57,
+      736
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tgy_4",
+    "texture": "b531e336-13b5-426b-af5f-f08b0ada69ce",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      255,
+      63
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      255,
+      63
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

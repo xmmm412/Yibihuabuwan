@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "video_1",
+    "texture": "c48e46b3-62a9-402b-8d54-89b41e46b769",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      75,
+      56
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      75,
+      56
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

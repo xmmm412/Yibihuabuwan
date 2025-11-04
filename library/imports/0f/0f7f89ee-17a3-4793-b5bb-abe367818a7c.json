@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dj_80",
+    "texture": "d295e211-eabc-4c7e-ba57-5ced2f3cce07",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      380,
+      127
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      380,
+      127
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Cuc xuong",
+    "texture": "60237dfa-4b4f-4b25-9bd2-a42ceefb543a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      124,
+      46
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      124,
+      46
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

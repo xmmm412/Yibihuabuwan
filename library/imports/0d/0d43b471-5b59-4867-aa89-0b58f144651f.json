@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "thung_son_trang",
+    "texture": "f2119788-a430-4805-ba69-050b9c5d5734",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      117,
+      190
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      117,
+      190
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

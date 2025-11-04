@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tay_nam",
+    "texture": "cbbb0421-c1a6-4b6f-ba09-7ee2ffe42b61",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      91,
+      126
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      91,
+      126
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

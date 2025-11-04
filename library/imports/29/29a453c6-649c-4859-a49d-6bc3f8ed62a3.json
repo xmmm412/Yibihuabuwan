@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "banh_before",
+    "texture": "a72ee12b-6abe-4f98-a836-89ce3fdd5782",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      210,
+      166
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      210,
+      166
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

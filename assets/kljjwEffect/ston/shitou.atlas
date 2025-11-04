@@ -1,0 +1,13 @@
+
+shitou.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+stone2
+  rotate: false
+  xy: 2, 2
+  size: 98, 82
+  orig: 98, 82
+  offset: 0, 0
+  index: -1

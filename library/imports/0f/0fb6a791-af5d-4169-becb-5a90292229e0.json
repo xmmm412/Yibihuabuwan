@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "choushui2",
+    "texture": "9f06bbff-562b-4864-ae09-77b832bd68c7",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      85,
+      84
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      85,
+      84
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

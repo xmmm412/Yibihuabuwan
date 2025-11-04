@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cho_canh_gac",
+    "texture": "d5942e18-cba1-48e5-8fa4-9e7df2238359",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      330,
+      187
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      330,
+      187
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

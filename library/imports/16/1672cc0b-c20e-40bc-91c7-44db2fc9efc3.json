@@ -1,0 +1,534 @@
+{
+  "__type__": "sp.SkeletonData",
+  "_name": "huxiqipao",
+  "_objFlags": 0,
+  "_native": "",
+  "_skeletonJson": {
+    "skeleton": {
+      "hash": "hqhKL/he1qfygBIAz0o4UB05zls",
+      "spine": "3.7.94",
+      "width": 52,
+      "height": 51,
+      "images": "./images/",
+      "audio": "E:/工作/spine文件/解救宝宝/漩涡"
+    },
+    "bones": [
+      {
+        "name": "root"
+      },
+      {
+        "name": "bone",
+        "parent": "root"
+      },
+      {
+        "name": "bone2",
+        "parent": "root"
+      },
+      {
+        "name": "bone3",
+        "parent": "root"
+      },
+      {
+        "name": "bone4",
+        "parent": "root"
+      },
+      {
+        "name": "bone5",
+        "parent": "root"
+      },
+      {
+        "name": "bone6",
+        "parent": "root"
+      },
+      {
+        "name": "bone7",
+        "parent": "root"
+      }
+    ],
+    "slots": [
+      {
+        "name": "paopao",
+        "bone": "bone",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao2",
+        "bone": "bone2",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao3",
+        "bone": "bone3",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao4",
+        "bone": "bone4",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao5",
+        "bone": "bone5",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao6",
+        "bone": "bone6",
+        "attachment": "paopao"
+      },
+      {
+        "name": "paopao7",
+        "bone": "bone7",
+        "attachment": "paopao"
+      }
+    ],
+    "skins": {
+      "default": {
+        "paopao": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao2": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao3": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao4": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao5": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao6": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        },
+        "paopao7": {
+          "paopao": {
+            "width": 52,
+            "height": 51
+          }
+        }
+      }
+    },
+    "animations": {
+      "huxiqipao": {
+        "slots": {
+          "paopao": {
+            "color": [
+              {
+                "time": 1.2,
+                "color": "ffffffff"
+              },
+              {
+                "time": 1.3667,
+                "color": "ffffff00"
+              }
+            ]
+          },
+          "paopao2": {
+            "color": [
+              {
+                "time": 1.6333,
+                "color": "ffffffff"
+              },
+              {
+                "time": 1.9333,
+                "color": "ffffff00"
+              }
+            ]
+          },
+          "paopao3": {
+            "color": [
+              {
+                "time": 1.7,
+                "color": "ffffffff"
+              },
+              {
+                "time": 2,
+                "color": "ffffff00"
+              }
+            ]
+          },
+          "paopao4": {
+            "color": [
+              {
+                "time": 1,
+                "color": "ffffffff"
+              },
+              {
+                "time": 1.2667,
+                "color": "ffffff00"
+              }
+            ]
+          },
+          "paopao5": {
+            "color": [
+              {
+                "time": 0.5,
+                "color": "ffffffff"
+              },
+              {
+                "time": 0.6667,
+                "color": "ffffff00",
+                "curve": "stepped"
+              },
+              {
+                "time": 1.3333,
+                "color": "ffffffff"
+              }
+            ]
+          },
+          "paopao6": {
+            "color": [
+              {
+                "time": 1,
+                "color": "ffffffff"
+              },
+              {
+                "time": 1.2667,
+                "color": "ffffff00",
+                "curve": "stepped"
+              },
+              {
+                "time": 1.6667,
+                "color": "ffffffff"
+              }
+            ]
+          },
+          "paopao7": {
+            "color": [
+              {
+                "time": 0.6,
+                "color": "ffffffff"
+              },
+              {
+                "time": 0.8667,
+                "color": "ffffff00",
+                "curve": "stepped"
+              },
+              {
+                "time": 1.4,
+                "color": "ffffffff"
+              }
+            ]
+          }
+        },
+        "bones": {
+          "bone": {
+            "translate": [
+              {
+                "time": 0,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "time": 1.3667,
+                "x": 67.93,
+                "y": 475.36
+              }
+            ],
+            "scale": [
+              {
+                "time": 1.2,
+                "x": 1,
+                "y": 1
+              },
+              {
+                "time": 1.3667,
+                "x": 1.545,
+                "y": 1.545
+              }
+            ]
+          },
+          "bone2": {
+            "translate": [
+              {
+                "time": 0,
+                "x": -11.23,
+                "y": 0,
+                "curve": "stepped"
+              },
+              {
+                "time": 0.4667,
+                "x": -11.23,
+                "y": 0
+              },
+              {
+                "time": 1.9333,
+                "x": -33.7,
+                "y": 394.99
+              }
+            ],
+            "scale": [
+              {
+                "time": 0,
+                "x": 0,
+                "y": 0,
+                "curve": "stepped"
+              },
+              {
+                "time": 0.4667,
+                "x": 0.794,
+                "y": 0.794,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.6333,
+                "x": 0.794,
+                "y": 0.794
+              },
+              {
+                "time": 1.9333,
+                "x": 1.252,
+                "y": 1.252
+              }
+            ]
+          },
+          "bone3": {
+            "translate": [
+              {
+                "time": 0,
+                "x": 41.18,
+                "y": 0,
+                "curve": "stepped"
+              },
+              {
+                "time": 0.7333,
+                "x": 41.18,
+                "y": 0
+              },
+              {
+                "time": 2,
+                "x": 3.74,
+                "y": 454.9
+              }
+            ],
+            "scale": [
+              {
+                "time": 0,
+                "x": 0.513,
+                "y": 0.513,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.7,
+                "x": 0.513,
+                "y": 0.513
+              },
+              {
+                "time": 2,
+                "x": 1.133,
+                "y": 1.133
+              }
+            ]
+          },
+          "bone4": {
+            "translate": [
+              {
+                "time": 0,
+                "x": 22.46,
+                "y": 0
+              },
+              {
+                "time": 1.2667,
+                "x": 22.46,
+                "y": 406.22
+              }
+            ],
+            "scale": [
+              {
+                "time": 0,
+                "x": 1.01,
+                "y": 1.01
+              },
+              {
+                "time": 1,
+                "x": 0.967,
+                "y": 0.967
+              },
+              {
+                "time": 1.2667,
+                "x": 1.311,
+                "y": 1.311
+              }
+            ]
+          },
+          "bone5": {
+            "translate": [
+              {
+                "time": 0,
+                "x": -4.68,
+                "y": 215.28
+              },
+              {
+                "time": 0.6667,
+                "x": 11.23,
+                "y": 430.56,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.3333,
+                "x": -20.59,
+                "y": 0
+              },
+              {
+                "time": 2,
+                "x": -4.68,
+                "y": 215.28
+              }
+            ],
+            "scale": [
+              {
+                "time": 0.5,
+                "x": 1,
+                "y": 1
+              },
+              {
+                "time": 0.6667,
+                "x": 1.434,
+                "y": 1.434,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.3333,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "time": 1.6,
+                "x": 1,
+                "y": 1
+              }
+            ]
+          },
+          "bone6": {
+            "translate": [
+              {
+                "time": 0,
+                "x": -15.44,
+                "y": 79.95
+              },
+              {
+                "time": 1.2667,
+                "x": 11.23,
+                "y": 383.76,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.6667,
+                "x": -22.46,
+                "y": 0
+              },
+              {
+                "time": 2,
+                "x": -15.44,
+                "y": 79.95
+              }
+            ],
+            "scale": [
+              {
+                "time": 0,
+                "x": 0.644,
+                "y": 0.644,
+                "curve": "stepped"
+              },
+              {
+                "time": 1,
+                "x": 0.644,
+                "y": 0.644
+              },
+              {
+                "time": 1.2667,
+                "x": 1.235,
+                "y": 1.235,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.6667,
+                "x": 0.644,
+                "y": 0.644
+              }
+            ]
+          },
+          "bone7": {
+            "translate": [
+              {
+                "time": 0,
+                "x": 5.96,
+                "y": 174.61
+              },
+              {
+                "time": 0.8667,
+                "x": 28.08,
+                "y": 426.82,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.4,
+                "x": -9.36,
+                "y": 0
+              },
+              {
+                "time": 2,
+                "x": 5.96,
+                "y": 174.61
+              }
+            ],
+            "scale": [
+              {
+                "time": 0,
+                "x": 0.586,
+                "y": 0.586,
+                "curve": "stepped"
+              },
+              {
+                "time": 0.6,
+                "x": 0.586,
+                "y": 0.586
+              },
+              {
+                "time": 0.8667,
+                "x": 0.951,
+                "y": 0.951,
+                "curve": "stepped"
+              },
+              {
+                "time": 1.4,
+                "x": 0.586,
+                "y": 0.586
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "_atlasText": "\r\nhuxiqipao.png\r\nsize: 64,64\r\nformat: RGBA8888\r\nfilter: Linear,Linear\r\nrepeat: none\r\npaopao\r\n  rotate: false\r\n  xy: 2, 2\r\n  size: 52, 51\r\n  orig: 52, 51\r\n  offset: 0, 0\r\n  index: -1\r\n",
+  "textures": [
+    {
+      "__uuid__": "83a71ba9-47c7-428c-a86c-3254bf76ae5a"
+    }
+  ],
+  "textureNames": [
+    "huxiqipao.png"
+  ],
+  "scale": 1
+}

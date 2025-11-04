@@ -1,0 +1,14 @@
+info face="face" size=40
+common lineHeight=40 scaleW=0 scaleH=0 pages=1
+page id=0 file="levelFont.png"
+chars count=10
+char id=48 x=47 y=0 width=45 height=58 xoffset=0 yoffset=0 xadvance=45 page=0 chnl=15
+char id=49 x=88 y=116 width=41 height=58 xoffset=0 yoffset=0 xadvance=41 page=0 chnl=15
+char id=50 x=92 y=0 width=45 height=58 xoffset=0 yoffset=0 xadvance=45 page=0 chnl=15
+char id=51 x=90 y=58 width=44 height=58 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=52 x=0 y=0 width=47 height=58 xoffset=0 yoffset=0 xadvance=47 page=0 chnl=15
+char id=53 x=0 y=116 width=44 height=58 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=54 x=137 y=0 width=44 height=59 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=55 x=44 y=116 width=44 height=58 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=56 x=0 y=58 width=45 height=58 xoffset=0 yoffset=0 xadvance=45 page=0 chnl=15
+char id=57 x=45 y=58 width=45 height=58 xoffset=0 yoffset=0 xadvance=45 page=0 chnl=15

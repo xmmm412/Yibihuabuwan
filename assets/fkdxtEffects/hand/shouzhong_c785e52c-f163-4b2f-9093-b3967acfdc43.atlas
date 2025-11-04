@@ -1,0 +1,20 @@
+
+shouzhong.png
+size: 226,115
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+手肿/impoact (1)
+  rotate: false
+  xy: 2, 2
+  size: 176, 111
+  orig: 177, 113
+  offset: 1, 0
+  index: -1
+手肿/main_21
+  rotate: false
+  xy: 180, 59
+  size: 44, 54
+  orig: 44, 55
+  offset: 0, 0
+  index: -1

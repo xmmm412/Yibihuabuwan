@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "win_tanchuang",
+    "texture": "2c21d47e-3a20-4d73-baa6-b018aa21b209",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      704,
+      200
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      704,
+      200
+    ],
+    "capInsets": [
+      197,
+      127,
+      230,
+      51
+    ]
+  }
+}

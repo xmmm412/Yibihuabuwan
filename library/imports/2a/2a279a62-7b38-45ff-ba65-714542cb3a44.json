@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shitou",
+    "texture": "a1b75f17-42b4-49df-9446-8997a491f7bf",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      33,
+      28
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      33,
+      28
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

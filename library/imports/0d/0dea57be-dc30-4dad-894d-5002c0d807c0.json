@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tuong_binh_thuong",
+    "texture": "219d3372-1388-46af-9610-3be06729e0e0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      70,
+      512
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      70,
+      512
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

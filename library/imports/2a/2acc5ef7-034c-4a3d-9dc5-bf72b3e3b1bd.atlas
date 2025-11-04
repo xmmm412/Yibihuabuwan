@@ -1,0 +1,13 @@
+
+shayu.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shayu
+  rotate: false
+  xy: 2, 2
+  size: 390, 205
+  orig: 390, 205
+  offset: 0, 0
+  index: -1

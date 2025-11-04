@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "yellowPothook",
+    "texture": "1c9f673e-b9d4-4ba1-9271-4be381f585f2",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      55,
+      145
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      55,
+      145
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

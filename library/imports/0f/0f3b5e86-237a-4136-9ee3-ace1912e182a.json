@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bao",
+    "texture": "77f76b77-8671-4c8e-9aae-d0b44e396317",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      270,
+      270
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      270,
+      270
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

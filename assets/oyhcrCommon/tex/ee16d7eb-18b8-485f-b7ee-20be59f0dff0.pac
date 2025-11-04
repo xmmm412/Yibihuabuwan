@@ -1,0 +1,1 @@
+{"__type__":"cc.SpriteAtlas","_spriteFrames":{"common_btn_back":{"__uuid__":"c0/Gti92pIVp0cKy9AYPO/"},"common_btn_close":{"__uuid__":"85XsrpQHtKF4OEYGL/cdSe"},"common_ui_mark":{"__uuid__":"eeuVqR41tGGJNL1bP4hsEu"},"common_ui_mask":{"__uuid__":"08WsxnAIFCQYsyCj35yt4I"},"common_ui_white":{"__uuid__":"94bR3YOdJIWpHioPRl4VNM"},"common_ui_video":{"__uuid__":"76/BBStEJO6r/KGIkwW41f"}}}

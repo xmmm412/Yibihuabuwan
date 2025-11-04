@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xe_hot_dog",
+    "texture": "dc342b10-cac7-473f-acce-aa878e6884b3",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      273,
+      357
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      273,
+      357
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

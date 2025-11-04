@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wrench",
+    "texture": "2b4ab248-9425-4e31-954e-52b75371cfb4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      419,
+      86
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      419,
+      86
+    ],
+    "capInsets": [
+      92,
+      0,
+      95,
+      0
+    ]
+  }
+}

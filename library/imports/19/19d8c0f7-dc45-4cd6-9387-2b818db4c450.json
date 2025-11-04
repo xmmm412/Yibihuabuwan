@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "game_zhangai1",
+    "texture": "1fc24c6f-a8c7-4f95-830c-72ddbedafaf6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      40,
+      8
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      40,
+      8
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

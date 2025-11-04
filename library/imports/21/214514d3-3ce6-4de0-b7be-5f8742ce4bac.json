@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "common_ui_newvideo",
+    "texture": "09735b66-f0cc-4136-9ea2-8afbdb169076",
+    "atlas": "",
+    "rect": [
+      4,
+      12,
+      79,
+      58
+    ],
+    "offset": [
+      0.5,
+      0
+    ],
+    "originalSize": [
+      86,
+      82
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

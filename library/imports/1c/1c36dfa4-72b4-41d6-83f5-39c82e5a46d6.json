@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "happy_wedding",
+    "texture": "907fc1fb-caa1-4f1c-9047-f97bab006a30",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      260,
+      169
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      260,
+      169
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

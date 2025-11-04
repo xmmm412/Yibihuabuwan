@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "game_pen_bg2",
+    "texture": "59249743-d3ee-498f-90c7-fdbef136e3f6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      96,
+      128
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      96,
+      128
+    ],
+    "capInsets": [
+      0,
+      0,
+      74,
+      0
+    ]
+  }
+}

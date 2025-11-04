@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bang_dieu_khien",
+    "texture": "aafdb5d4-db08-4af0-8958-195883b49023",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      84,
+      297
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      84,
+      297
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

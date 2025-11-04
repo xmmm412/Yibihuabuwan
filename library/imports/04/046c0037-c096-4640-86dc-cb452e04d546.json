@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "choose_guanqia_bg2",
+    "texture": "0a79e2d1-2a70-43e2-bb3b-ea625d7781d4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      286,
+      207
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      286,
+      207
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

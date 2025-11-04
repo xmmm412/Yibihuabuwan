@@ -1,0 +1,55 @@
+
+jiesuo.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c1
+  rotate: false
+  xy: 2, 40
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+c2
+  rotate: false
+  xy: 870, 373
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+c3
+  rotate: false
+  xy: 1405, 908
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+c4
+  rotate: false
+  xy: 2, 2
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+c5
+  rotate: false
+  xy: 40, 40
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+g1
+  rotate: false
+  xy: 870, 411
+  size: 533, 533
+  orig: 533, 533
+  offset: 0, 0
+  index: -1
+g2
+  rotate: false
+  xy: 2, 78
+  size: 866, 866
+  orig: 866, 866
+  offset: 0, 0
+  index: -1

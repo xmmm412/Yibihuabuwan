@@ -1,0 +1,62 @@
+
+huoyan.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo31
+  rotate: true
+  xy: 287, 59
+  size: 59, 106
+  orig: 59, 106
+  offset: 0, 0
+  index: -1
+huo32
+  rotate: false
+  xy: 2, 13
+  size: 62, 105
+  orig: 62, 105
+  offset: 0, 0
+  index: -1
+huo33
+  rotate: true
+  xy: 177, 62
+  size: 56, 108
+  orig: 56, 108
+  offset: 0, 0
+  index: -1
+huo34
+  rotate: true
+  xy: 395, 65
+  size: 53, 109
+  orig: 53, 109
+  offset: 0, 0
+  index: -1
+huo35
+  rotate: true
+  xy: 177, 6
+  size: 54, 93
+  orig: 54, 93
+  offset: 0, 0
+  index: -1
+huo36
+  rotate: true
+  xy: 66, 61
+  size: 57, 109
+  orig: 57, 109
+  offset: 0, 0
+  index: -1
+huo37
+  rotate: true
+  xy: 66, 2
+  size: 57, 101
+  orig: 57, 101
+  offset: 0, 0
+  index: -1
+huo38
+  rotate: true
+  xy: 395, 6
+  size: 57, 98
+  orig: 57, 98
+  offset: 0, 0
+  index: -1

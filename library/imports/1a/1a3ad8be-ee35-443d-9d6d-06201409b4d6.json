@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bien_bao_mat_sau",
+    "texture": "c7ae4be5-88c7-4b50-8231-2111339586f6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      166,
+      152
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      166,
+      152
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

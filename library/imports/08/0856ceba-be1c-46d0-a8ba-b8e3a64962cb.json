@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tg_jindutiao1",
+    "texture": "06676b3f-87eb-4962-aaf1-38ec59285937",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      47,
+      62
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      47,
+      62
+    ],
+    "capInsets": [
+      15,
+      16,
+      16,
+      16
+    ]
+  }
+}

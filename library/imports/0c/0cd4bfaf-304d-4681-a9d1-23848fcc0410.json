@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chanzi",
+    "texture": "5ddc7751-207f-4e2f-bc61-19613c019f3e",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      864,
+      200
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      864,
+      200
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

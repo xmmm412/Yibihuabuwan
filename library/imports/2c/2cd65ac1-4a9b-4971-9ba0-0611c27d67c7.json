@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "rem_mo",
+    "texture": "a6d57c64-9e99-440f-94c2-dcfb8f8ada8e",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      127,
+      512
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      127,
+      512
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

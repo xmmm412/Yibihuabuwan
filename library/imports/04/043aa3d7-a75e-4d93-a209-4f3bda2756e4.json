@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tg_light2",
+    "texture": "dd87914d-9169-456e-a9dc-e88c4bc5708a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      840,
+      832
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      840,
+      832
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

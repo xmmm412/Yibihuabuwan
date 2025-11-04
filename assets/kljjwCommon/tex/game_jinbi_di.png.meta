@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d4553d81-2ec9-4c4d-8a1c-5b08dba04696",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 267,
+  "height": 77,
+  "platformSettings": {},
+  "subMetas": {
+    "game_jinbi_di": {
+      "ver": "1.0.6",
+      "uuid": "78de0138-0a2e-47c7-96db-4ce7742844f9",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d4553d81-2ec9-4c4d-8a1c-5b08dba04696",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 267,
+      "height": 77,
+      "rawWidth": 267,
+      "rawHeight": 77,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

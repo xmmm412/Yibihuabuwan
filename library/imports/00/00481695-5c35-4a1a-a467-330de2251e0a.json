@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "canh_tu_tren_dong",
+    "texture": "c9991d42-b6e2-40ac-bd42-084c34ee026f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      137,
+      102
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      137,
+      102
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

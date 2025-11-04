@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tg_lose",
+    "texture": "0c5eeb86-a870-4dd5-a3a8-8f41c1cea12a",
+    "atlas": "",
+    "rect": [
+      1,
+      0,
+      303,
+      420
+    ],
+    "offset": [
+      -17,
+      0
+    ],
+    "originalSize": [
+      339,
+      420
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

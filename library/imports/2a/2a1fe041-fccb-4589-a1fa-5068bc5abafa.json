@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "skin2_2",
+    "texture": "07c92963-db0b-40b3-ab4e-1328d1020350",
+    "atlas": "a3621297-bfe0-4a3a-9113-e6a34661f093",
+    "rect": [
+      296,
+      619,
+      279,
+      279
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      279,
+      279
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

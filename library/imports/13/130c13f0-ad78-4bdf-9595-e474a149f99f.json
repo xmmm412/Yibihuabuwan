@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "song_bien",
+    "texture": "3b52fa4e-a697-4234-9aa0-3fdd625b4d11",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      1080,
+      618
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      1080,
+      618
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

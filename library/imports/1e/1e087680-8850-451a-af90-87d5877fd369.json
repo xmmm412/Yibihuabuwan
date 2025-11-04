@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "m_music_close",
+    "texture": "b2a979ef-06a3-49d2-b960-bc71f81751d8",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      128,
+      160
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      128,
+      160
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

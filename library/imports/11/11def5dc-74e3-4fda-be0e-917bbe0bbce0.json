@@ -1,0 +1,121 @@
+{
+  "__type__": "sp.SkeletonData",
+  "_name": "shanguang2",
+  "_objFlags": 0,
+  "_native": "",
+  "_skeletonJson": {
+    "skeleton": {
+      "hash": "WVeAJBgWwyVGqYsTuValdyy3XM4",
+      "spine": "3.8.99",
+      "images": "",
+      "audio": ""
+    },
+    "bones": [
+      {
+        "name": "root"
+      },
+      {
+        "name": "light2",
+        "parent": "root",
+        "x": 10.71
+      }
+    ],
+    "slots": [
+      {
+        "name": "light2",
+        "bone": "light2",
+        "color": "fffbd8ff",
+        "blend": "additive"
+      }
+    ],
+    "skins": [
+      {
+        "name": "default",
+        "attachments": {
+          "light2": {
+            "闪光2/images/1": {
+              "y": 0.5,
+              "width": 128,
+              "height": 103
+            },
+            "闪光2/images/2": {
+              "width": 128,
+              "height": 102
+            },
+            "闪光2/images/3": {
+              "y": 0.5,
+              "width": 128,
+              "height": 103
+            },
+            "闪光2/images/4": {
+              "width": 128,
+              "height": 102
+            },
+            "闪光2/images/5": {
+              "width": 128,
+              "height": 102
+            }
+          }
+        }
+      }
+    ],
+    "animations": {
+      "animation": {
+        "slots": {
+          "light2": {
+            "attachment": [
+              {
+                "name": "闪光2/images/1"
+              },
+              {
+                "time": 0.0667,
+                "name": "闪光2/images/2"
+              },
+              {
+                "time": 0.1333,
+                "name": "闪光2/images/3"
+              },
+              {
+                "time": 0.2,
+                "name": "闪光2/images/4"
+              },
+              {
+                "time": 0.2667,
+                "name": "闪光2/images/5"
+              }
+            ]
+          }
+        },
+        "bones": {
+          "light2": {
+            "translate": [
+              {},
+              {
+                "time": 0.2667,
+                "x": 10.71
+              }
+            ],
+            "scale": [
+              {},
+              {
+                "time": 0.2667,
+                "x": 1.979,
+                "y": 1.979
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "_atlasText": "\r\nshanguang2.png\r\nsize: 103,322\r\nformat: RGBA8888\r\nfilter: Linear,Linear\r\nrepeat: none\r\n闪光2/images/1\r\n  rotate: false\r\n  xy: 5, 270\r\n  size: 63, 50\r\n  orig: 128, 103\r\n  offset: 22, 25\r\n  index: -1\r\n闪光2/images/2\r\n  rotate: false\r\n  xy: 2, 195\r\n  size: 82, 73\r\n  orig: 128, 102\r\n  offset: 14, 14\r\n  index: -1\r\n闪光2/images/3\r\n  rotate: false\r\n  xy: 2, 101\r\n  size: 93, 92\r\n  orig: 128, 103\r\n  offset: 7, 7\r\n  index: -1\r\n闪光2/images/4\r\n  rotate: false\r\n  xy: 2, 2\r\n  size: 99, 97\r\n  orig: 128, 102\r\n  offset: 3, 2\r\n  index: -1\r\n闪光2/images/5\r\n  rotate: false\r\n  xy: 2, 319\r\n  size: 1, 1\r\n  orig: 1, 1\r\n  offset: 0, 0\r\n  index: -1\r\n",
+  "textures": [
+    {
+      "__uuid__": "53c2f690-6a88-4d08-a70f-ec30eb6d02d8"
+    }
+  ],
+  "textureNames": [
+    "shanguang2.png"
+  ],
+  "scale": 1
+}

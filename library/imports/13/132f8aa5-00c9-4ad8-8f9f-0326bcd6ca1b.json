@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "native_inters_v11_bg",
+    "texture": "c4658c84-66df-46d3-b1f6-4c220458a717",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      1071,
+      1198
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      1071,
+      1198
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

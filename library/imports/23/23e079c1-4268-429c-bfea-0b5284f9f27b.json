@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "8",
+    "texture": "32c6b8d6-b48f-4fb8-b697-ec53ea3f5be5",
+    "atlas": "",
+    "rect": [
+      49,
+      29,
+      278,
+      460
+    ],
+    "offset": [
+      0.5,
+      0
+    ],
+    "originalSize": [
+      375,
+      518
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

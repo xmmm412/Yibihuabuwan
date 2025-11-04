@@ -1,0 +1,1088 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "lv_59",
+    "root": {
+      "__id__": 1
+    },
+    "node": {
+      "__id__": 18
+    },
+    "propNode": {
+      "__id__": 2
+    },
+    "ctx_2": {
+      "__id__": 15
+    },
+    "ctx_1": {
+      "__id__": 13
+    },
+    "gamePng": {
+      "__id__": 11
+    },
+    "ropeEnd": {
+      "__id__": 3
+    },
+    "lStartNode": {
+      "__id__": 8
+    },
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "asyncLoadAssets": false,
+    "readonly": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "lv_59",
+    "_children": [
+      {
+        "__id__": 10
+      },
+      {
+        "__id__": 12
+      },
+      {
+        "__id__": 14
+      },
+      {
+        "__id__": 8
+      },
+      {
+        "__id__": 3
+      },
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 7
+      }
+    ],
+    "_components": [
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "node": {
+          "__id__": 1
+        }
+      },
+      {
+        "__type__": "1fe2esGqQpHZqqtpGWfT+JY",
+        "node": {
+          "__id__": 1
+        },
+        "lStartNode": {
+          "__id__": 8
+        },
+        "ropeEnd": {
+          "__id__": 3
+        },
+        "gamePng": {
+          "__id__": 11
+        },
+        "ctx_1": {
+          "__id__": 13
+        },
+        "ctx_2": {
+          "__id__": 15
+        },
+        "propNode": {
+          "__id__": 2
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1080,
+      "height": 2400
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        540,
+        960,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "polygon",
+    "_groupIndex": 30,
+    "groupIndex": 30,
+    "_components": [
+      {
+        "__type__": "cc.RigidBody",
+        "_type": 0,
+        "enabledContactListener": true,
+        "node": {
+          "__id__": 2
+        }
+      },
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "_verticalCenter": 146.159,
+        "_horizontalCenter": -424.588,
+        "node": {
+          "__id__": 2
+        }
+      },
+      {
+        "__type__": "c85c9c/kCJJ7JXLdsjnyFnR",
+        "node": {
+          "__id__": 2
+        }
+      },
+      {
+        "__type__": "cc.Sprite",
+        "_sizeMode": 0,
+        "node": {
+          "__id__": 2
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ]
+      },
+      {
+        "__type__": "cc.PhysicsPolygonCollider",
+        "node": {
+          "__id__": 2
+        },
+        "points": [
+          {
+            "__type__": "cc.Vec2",
+            "x": -26.6,
+            "y": 3.6
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 20.3,
+            "y": -26.1
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 30,
+            "y": -7.1
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -17.8,
+            "y": 20.7
+          }
+        ]
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "0fQMENLSBDSqdZbbcZVSrN",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 51,
+      "height": 33
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        -424.588,
+        146.159,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0.404
+      ]
+    },
+    "_parent": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "ropeEnd",
+    "_groupIndex": 29,
+    "groupIndex": 29,
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [
+      {
+        "__id__": 17
+      }
+    ],
+    "_components": [
+      {
+        "__type__": "cc.RigidBody",
+        "_gravityScale": 0,
+        "node": {
+          "__id__": 3
+        }
+      },
+      {
+        "__type__": "cc.PhysicsCircleCollider",
+        "_friction": 0,
+        "_radius": 30,
+        "node": {
+          "__id__": 3
+        }
+      },
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "_verticalCenter": -230.101,
+        "_horizontalCenter": 240.862,
+        "node": {
+          "__id__": 3
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "06Jfu2bwlPtaIb9K1slu0s",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 50,
+      "height": 50
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        240.862,
+        -230.101,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "polygon",
+    "_groupIndex": 30,
+    "groupIndex": 30,
+    "_components": [
+      {
+        "__type__": "cc.RigidBody",
+        "_type": 0,
+        "enabledContactListener": true,
+        "node": {
+          "__id__": 4
+        }
+      },
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "_verticalCenter": 5.898,
+        "_horizontalCenter": -216.042,
+        "node": {
+          "__id__": 4
+        }
+      },
+      {
+        "__type__": "c85c9c/kCJJ7JXLdsjnyFnR",
+        "touchTag": 2,
+        "node": {
+          "__id__": 4
+        }
+      },
+      {
+        "__type__": "cc.Sprite",
+        "_sizeMode": 0,
+        "node": {
+          "__id__": 4
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ]
+      },
+      {
+        "__type__": "cc.PhysicsPolygonCollider",
+        "node": {
+          "__id__": 4
+        },
+        "points": [
+          {
+            "__type__": "cc.Vec2",
+            "x": -318,
+            "y": -350
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -199,
+            "y": -396
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -163,
+            "y": -392
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -150,
+            "y": -87
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -111,
+            "y": -151
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 81,
+            "y": -164
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 161,
+            "y": -170
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 138,
+            "y": -405
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 308,
+            "y": -386
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 232,
+            "y": 52
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 66,
+            "y": 98
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 26,
+            "y": 228
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -59,
+            "y": 254
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -65,
+            "y": 106
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -134,
+            "y": 45
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -183,
+            "y": 81
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -253,
+            "y": 87
+          }
+        ]
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "46MMNuwVlKroKmKcwkH61X",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 51,
+      "height": 33
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        -216.042,
+        5.898,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0.404
+      ]
+    },
+    "_parent": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "physics",
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 6
+      }
+    ],
+    "_components": [
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "node": {
+          "__id__": 5
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "dcCk0djgVLt5GCAqiPvXL7",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1080,
+      "height": 2400
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "polygon",
+    "_groupIndex": 30,
+    "groupIndex": 30,
+    "_parent": {
+      "__id__": 5
+    },
+    "_components": [
+      {
+        "__type__": "cc.RigidBody",
+        "_type": 0,
+        "enabledContactListener": true,
+        "node": {
+          "__id__": 6
+        }
+      },
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 18,
+        "_verticalCenter": 450.498,
+        "_horizontalCenter": 43.828,
+        "node": {
+          "__id__": 6
+        }
+      },
+      {
+        "__type__": "cc.Sprite",
+        "_sizeMode": 0,
+        "node": {
+          "__id__": 6
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ]
+      },
+      {
+        "__type__": "cc.PhysicsPolygonCollider",
+        "node": {
+          "__id__": 6
+        },
+        "points": [
+          {
+            "__type__": "cc.Vec2",
+            "x": -163.2,
+            "y": -182
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 153.7,
+            "y": -182.7
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 185,
+            "y": -115.5
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": 114.3,
+            "y": 131.9
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -123,
+            "y": 130.8
+          },
+          {
+            "__type__": "cc.Vec2",
+            "x": -195.1,
+            "y": -115.6
+          }
+        ]
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "24OyvUKcFBOrr7xLGPtTW+",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 51,
+      "height": 33
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        43.828,
+        450.498,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0.404
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "target",
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [
+      {
+        "__id__": 9
+      },
+      {
+        "__id__": 18
+      }
+    ],
+    "_components": [
+      {
+        "__type__": "f751dzxiz1GN6GdXQPRupG0",
+        "node": {
+          "__id__": 7
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "a52phlnMhITrZbS9Zsg8xw",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 214.4,
+      "height": 179.2
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.18068097014925372,
+      "y": 0.007516741071428502
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        352.863,
+        8.15,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "ropeStart",
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [
+      {
+        "__id__": 16
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "02CtM5G1pP9IdHYsLThUNg",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 30,
+      "height": 30
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        297.734,
+        -176.584,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "qipao",
+    "_parent": {
+      "__id__": 7
+    },
+    "_components": [
+      {
+        "__type__": "cc.Sprite",
+        "_sizeMode": 0,
+        "node": {
+          "__id__": 9
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ],
+        "_spriteFrame": {
+          "__uuid__": "fdf9e9f9-086d-4e5b-a7e9-d8b19884093c"
+        }
+      },
+      {
+        "__type__": "cc.Widget",
+        "_alignFlags": 45,
+        "_originalWidth": 214.4,
+        "_originalHeight": 179.2,
+        "node": {
+          "__id__": 9
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "0dFYhkbJVICrjBboCUydS1",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 214.4,
+      "height": 179.2
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        68.462,
+        88.253,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "gamePng",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 11
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "67nIlDe2pN94i2knGrP9RL",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1080,
+      "height": 2400
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_sizeMode": 0,
+    "node": {
+      "__id__": 10
+    },
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ]
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "graphics_1",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 13
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "d3lNHSGuRIZ7B3Fya3a2e5",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    }
+  },
+  {
+    "__type__": "cc.Graphics",
+    "node": {
+      "__id__": 12
+    },
+    "_materials": [
+      {
+        "__uuid__": "a153945d-2511-4c14-be7b-05d242f47d57"
+      }
+    ],
+    "_strokeColor": {
+      "__type__": "cc.Color",
+      "a": 255,
+      "b": 36,
+      "g": 60,
+      "r": 86
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "graphics_2",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 15
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "f3OJvgZ55McpZ7t8BX55/b",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    }
+  },
+  {
+    "__type__": "cc.Graphics",
+    "node": {
+      "__id__": 14
+    },
+    "_materials": [
+      {
+        "__uuid__": "a153945d-2511-4c14-be7b-05d242f47d57"
+      }
+    ],
+    "_strokeColor": {
+      "__type__": "cc.Color",
+      "a": 255,
+      "b": 152,
+      "g": 205,
+      "r": 255
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "handSprite",
+    "_parent": {
+      "__id__": 8
+    },
+    "_components": [
+      {
+        "__type__": "cc.Sprite",
+        "node": {
+          "__id__": 16
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ],
+        "_spriteFrame": {
+          "__uuid__": "fd9ecfb9-6fad-4708-805e-085ccbe0bfdf"
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "c3DEppIRVDbZrNAaflc52S",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 116,
+      "height": 90
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        2.888,
+        1.444,
+        0,
+        0,
+        0,
+        -0.807861321965609,
+        0.5893726193775705,
+        1,
+        1,
+        0.8
+      ]
+    },
+    "_eulerAngles": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": -107.77499999999996
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "handSprite",
+    "_parent": {
+      "__id__": 3
+    },
+    "_components": [
+      {
+        "__type__": "cc.Sprite",
+        "node": {
+          "__id__": 17
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ],
+        "_spriteFrame": {
+          "__uuid__": "9266fd91-43a9-4224-a655-50f4e276d134"
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "0dELXjw3FGt5QlL7D3t+u8",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 77,
+      "height": 52
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.07454545454545458,
+      "y": 0.7655769230769232
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.8240273195329761,
+        0.566550065451676,
+        0.9,
+        0.9,
+        1
+      ]
+    },
+    "_eulerAngles": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": -110.97999999999999
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "sprite",
+    "_parent": {
+      "__id__": 7
+    },
+    "_components": [
+      {
+        "__type__": "cc.Sprite",
+        "node": {
+          "__id__": 18
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ],
+        "_spriteFrame": {
+          "__uuid__": "a03a42a7-dd1d-4b4a-9aca-d031a53b9afb"
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "84xFIuo+pK2L8qKzU3bhTN",
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 51,
+      "height": 40
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        66.96,
+        106.192,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1.079,
+        1.079,
+        1.798
+      ]
+    }
+  }
+]

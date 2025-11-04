@@ -1,0 +1,48 @@
+
+xuanwofeng.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+x1
+  rotate: false
+  xy: 133, 2
+  size: 115, 94
+  orig: 115, 94
+  offset: 0, 0
+  index: -1
+x2
+  rotate: false
+  xy: 2, 2
+  size: 129, 94
+  orig: 129, 94
+  offset: 0, 0
+  index: -1
+x3
+  rotate: false
+  xy: 250, 7
+  size: 111, 89
+  orig: 111, 89
+  offset: 0, 0
+  index: -1
+x4
+  rotate: false
+  xy: 363, 11
+  size: 107, 85
+  orig: 107, 85
+  offset: 0, 0
+  index: -1
+x5
+  rotate: false
+  xy: 472, 20
+  size: 103, 76
+  orig: 103, 76
+  offset: 0, 0
+  index: -1
+x6
+  rotate: false
+  xy: 577, 27
+  size: 103, 69
+  orig: 103, 69
+  offset: 0, 0
+  index: -1

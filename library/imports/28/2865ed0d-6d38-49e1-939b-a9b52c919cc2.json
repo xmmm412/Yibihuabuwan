@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "share_text",
+    "texture": "21bafd23-416c-4e3e-9f77-774c5ec600cb",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      215,
+      67
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      215,
+      67
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

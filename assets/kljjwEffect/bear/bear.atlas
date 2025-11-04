@@ -1,0 +1,41 @@
+
+bear.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bleg_1
+  rotate: true
+  xy: 541, 61
+  size: 119, 168
+  orig: 119, 168
+  offset: 0, 0
+  index: -1
+Bleg_2
+  rotate: true
+  xy: 855, 85
+  size: 95, 131
+  orig: 95, 131
+  offset: 0, 0
+  index: -1
+Fleg_1
+  rotate: true
+  xy: 356, 53
+  size: 127, 183
+  orig: 127, 183
+  offset: 0, 0
+  index: -1
+Fleg_2
+  rotate: true
+  xy: 711, 76
+  size: 104, 142
+  orig: 104, 142
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 352, 178
+  orig: 352, 178
+  offset: 0, 0
+  index: -1

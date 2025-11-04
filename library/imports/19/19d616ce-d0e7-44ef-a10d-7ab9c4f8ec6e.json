@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "slash",
+    "texture": "ad16ec59-b4fa-4ec2-8073-843cd5595489",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      130,
+      53
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      130,
+      53
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

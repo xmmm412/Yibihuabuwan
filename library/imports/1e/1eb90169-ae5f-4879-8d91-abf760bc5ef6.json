@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "prison",
+    "texture": "36094d65-0260-4c2f-990e-7031b09436f6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      368,
+      430
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      368,
+      430
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

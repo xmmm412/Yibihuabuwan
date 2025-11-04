@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ladder3",
+    "texture": "ff67edde-2527-40c3-9a5d-a1b6758abb61",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      88,
+      752
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      88,
+      752
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

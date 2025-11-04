@@ -1,0 +1,27 @@
+
+feng.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feng
+  rotate: false
+  xy: 2, 70
+  size: 809, 162
+  orig: 809, 162
+  offset: 0, 0
+  index: -1
+feng2
+  rotate: false
+  xy: 813, 2
+  size: 764, 102
+  orig: 764, 102
+  offset: 0, 0
+  index: -1
+feng3
+  rotate: false
+  xy: 813, 106
+  size: 751, 126
+  orig: 751, 126
+  offset: 0, 0
+  index: -1

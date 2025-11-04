@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hop_bong_ngo_day",
+    "texture": "c173eb3b-86d6-498f-94c3-9aeca28f150d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      138,
+      232
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      138,
+      232
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

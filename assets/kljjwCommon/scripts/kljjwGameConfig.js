@@ -1,0 +1,80 @@
+var e = require;
+var o = module;
+o.exports = {
+    _maxSkinIndex: 10,
+    _maxLevel: 68,
+    LOCAL_DATA_NAMES: {
+        LEVEL: "kljjw_level",
+        MUSIC: "kljjw_music",
+        EFFECT: "kljjw_effect",
+        COIN: "kljjw_coin",
+        USESKIN: "kljjw_useSkin",
+        NEXTSKIN: "kljjw_nextSkin",
+        NEXTSKINGATHERRATE: "kljjw_nextSkinGatherRate",
+        HAVINGSKIN: "kljjw_havingSkin",
+        BUYSKINNUM: "kljjw_buySkinNum",
+        NOWLVPREFABINDEX: "kljjw_nowLvPrefabIndex"
+    },
+    PHYSICS_GROUP: {
+        FLOOR: "floor",
+        GEAR: "gear",
+        POTHOOK: "pothook",
+        STON: "ston",
+        LADDER: "ladder",
+        CLAW: "claw",
+        CAP: "cap",
+        CIRCLE: "circle",
+        PLUG: "plug",
+        TNT: "TNT",
+        MANHEAD: "manHead",
+        MANBODY: "manBody",
+        THORN: "thorn",
+        FIRE: "fire",
+        BALLOON: "balloon",
+        BOX: "box",
+        BALL: "ball",
+        WATER: "water"
+    },
+    MAN_STATU: {DANGER: 0, ESCAPE: 1, DIED: 2, READYDIED: 3},
+    MAN_SKINS: [
+        "clothing001",
+        "clothing002",
+        "clothing003",
+        "clothing004",
+        "clothing006",
+        "clothing010",
+        "clothing008",
+        "clothing005",
+        "clothing007",
+        "clothing009"
+    ],
+    MAN_ANIMATION: {
+        KONGZHONGZZ: "kongzhongzhengzha",
+        HAIPA: "haipa",
+        ZHAOSHOU: "zhaoshou",
+        KAIXIN: "kaixin",
+        SHITOUYA: "shitouya",
+        SIWANG: "siwang",
+        WUDAO: "wudao",
+        ZHISHI: "zhishi",
+        ZCDIAOLUO: "zcdiaoluo",
+        ZHUOYI: "zhuoyi",
+        SWDIAOLUO: "swdiaoluo",
+        GJGOUXIONG: "gjgouxiong",
+        GJSHAYU: "gjshayu",
+        NISHUI: "nishui",
+        JIUSHENGQUAN: "jiushengquan",
+        SHEJI: "sheji",
+        GJXIONG: "gjxiong",
+        HUANCHONG: "huanchong"
+    },
+    SP_EFFECT_NAME: {
+        BALLOON: "ballonEffect",
+        VORTEX: "vortexEffect",
+        COIN: "coinEffect",
+        BIG_HobbyhorseEffect: "bigHobbyhorseEffect",
+        SMALL_HobbyhorseEffect: "smallHobbyhorseEffect",
+        STONBOOMEFFRCT: "stonBoomEffect",
+        PURPLECIRCLECOINEFFECT: "purpleCircleCoinEffect"
+    }
+};

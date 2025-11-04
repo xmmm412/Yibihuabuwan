@@ -1,0 +1,55 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "shayuAnim",
+  "_duration": 4,
+  "sample": 20,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 1,
+          "value": 331.7550048828125
+        },
+        {
+          "frame": 2,
+          "value": 0
+        },
+        {
+          "frame": 3,
+          "value": -331
+        },
+        {
+          "frame": 4,
+          "value": 0
+        }
+      ],
+      "scaleX": [
+        {
+          "frame": 0,
+          "value": 1
+        },
+        {
+          "frame": 0.95,
+          "value": 1
+        },
+        {
+          "frame": 1,
+          "value": -1
+        },
+        {
+          "frame": 3,
+          "value": -1
+        },
+        {
+          "frame": 3.05,
+          "value": 1
+        }
+      ]
+    }
+  }
+}

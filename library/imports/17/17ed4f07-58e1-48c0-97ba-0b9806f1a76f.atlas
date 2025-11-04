@@ -1,0 +1,62 @@
+
+TNT.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tnt_01
+  rotate: false
+  xy: 2, 2
+  size: 205, 171
+  orig: 205, 171
+  offset: 0, 0
+  index: -1
+tnt_02
+  rotate: false
+  xy: 209, 2
+  size: 205, 171
+  orig: 205, 171
+  offset: 0, 0
+  index: -1
+tnt_04
+  rotate: false
+  xy: 416, 2
+  size: 205, 171
+  orig: 205, 171
+  offset: 0, 0
+  index: -1
+tnt_07
+  rotate: false
+  xy: 1037, 3
+  size: 205, 170
+  orig: 205, 170
+  offset: 0, 0
+  index: -1
+tnt_09
+  rotate: false
+  xy: 1244, 3
+  size: 205, 170
+  orig: 205, 170
+  offset: 0, 0
+  index: -1
+tnt_10
+  rotate: false
+  xy: 1451, 3
+  size: 205, 170
+  orig: 205, 170
+  offset: 0, 0
+  index: -1
+tnt_14
+  rotate: false
+  xy: 623, 2
+  size: 205, 171
+  orig: 205, 171
+  offset: 0, 0
+  index: -1
+tnt_15
+  rotate: false
+  xy: 830, 2
+  size: 205, 171
+  orig: 205, 171
+  offset: 0, 0
+  index: -1

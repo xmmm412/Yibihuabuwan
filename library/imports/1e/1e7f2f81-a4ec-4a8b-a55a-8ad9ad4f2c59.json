@@ -1,0 +1,130 @@
+{
+  "__type__": "cc.BitmapFont",
+  "_name": "gameLevelFont",
+  "_objFlags": 0,
+  "_native": "",
+  "fntDataStr": "",
+  "spriteFrame": {
+    "__uuid__": "fa6587b4-d4b8-42f0-9073-d32fe52264c9"
+  },
+  "fontSize": 40,
+  "_fntConfig": {
+    "commonHeight": 40,
+    "fontSize": 40,
+    "atlasName": "gameLevelFont.png",
+    "fontDefDictionary": {
+      "48": {
+        "rect": {
+          "x": 48,
+          "y": 0,
+          "width": 46,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 46
+      },
+      "49": {
+        "rect": {
+          "x": 45,
+          "y": 119,
+          "width": 42,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 42
+      },
+      "50": {
+        "rect": {
+          "x": 0,
+          "y": 59,
+          "width": 45,
+          "height": 60
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      },
+      "51": {
+        "rect": {
+          "x": 45,
+          "y": 59,
+          "width": 45,
+          "height": 60
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      },
+      "52": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 48
+      },
+      "53": {
+        "rect": {
+          "x": 90,
+          "y": 59,
+          "width": 45,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      },
+      "54": {
+        "rect": {
+          "x": 140,
+          "y": 0,
+          "width": 45,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      },
+      "55": {
+        "rect": {
+          "x": 140,
+          "y": 59,
+          "width": 45,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      },
+      "56": {
+        "rect": {
+          "x": 94,
+          "y": 0,
+          "width": 46,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 46
+      },
+      "57": {
+        "rect": {
+          "x": 0,
+          "y": 119,
+          "width": 45,
+          "height": 59
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 45
+      }
+    },
+    "kerningDict": {}
+  },
+  "_fontDefDictionary": null
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "dcbc0e3a-dc9e-47e6-8762-b1862b363a57",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 272,
+  "height": 228,
+  "platformSettings": {},
+  "subMetas": {
+    "bong_thoai_cap_mong": {
+      "ver": "1.0.6",
+      "uuid": "77a143a8-5382-4da0-b454-b43e6b5867b2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "dcbc0e3a-dc9e-47e6-8762-b1862b363a57",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 272,
+      "height": 228,
+      "rawWidth": 272,
+      "rawHeight": 228,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

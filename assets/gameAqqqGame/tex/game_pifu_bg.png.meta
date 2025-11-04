@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "48dc1599-5713-4888-8e50-66ad0d288a49",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 133,
+  "height": 134,
+  "platformSettings": {},
+  "subMetas": {
+    "game_pifu_bg": {
+      "ver": "1.0.6",
+      "uuid": "0573af77-f28f-4383-897a-e8f880b7999d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "48dc1599-5713-4888-8e50-66ad0d288a49",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 133,
+      "height": 134,
+      "rawWidth": 133,
+      "rawHeight": 134,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

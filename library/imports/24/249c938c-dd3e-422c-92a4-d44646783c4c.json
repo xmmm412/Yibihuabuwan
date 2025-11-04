@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bear",
+    "texture": "d9bbee96-439f-4b27-ae5d-1434ad49cd6e",
+    "atlas": "",
+    "rect": [
+      3,
+      3,
+      982,
+      176
+    ],
+    "offset": [
+      -18,
+      37
+    ],
+    "originalSize": [
+      1024,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

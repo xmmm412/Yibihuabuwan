@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dia_thuc_an",
+    "texture": "e0daf2a2-cbf9-4f90-81a0-91d97d1c97f9",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      150,
+      82
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      150,
+      82
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

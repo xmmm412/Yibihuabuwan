@@ -1,0 +1,13 @@
+
+heart.png
+size: 46,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+爱心和音乐符/trai_tim
+  rotate: false
+  xy: 2, 2
+  size: 42, 40
+  orig: 42, 40
+  offset: 0, 0
+  index: -1

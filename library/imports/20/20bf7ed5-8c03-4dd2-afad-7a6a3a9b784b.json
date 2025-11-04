@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cay_treo_ao",
+    "texture": "c9f81c98-1cbe-4a4f-abae-d2f4af47176f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      179,
+      208
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      179,
+      208
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

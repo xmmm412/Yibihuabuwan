@@ -1,0 +1,16 @@
+info face="face" size=40
+common lineHeight=40 scaleW=0 scaleH=0 pages=1
+page id=0 file="loadingFont.png"
+chars count=12
+char id=37 x=0 y=0 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=46 x=111 y=82 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=48 x=37 y=0 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=49 x=74 y=0 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=50 x=0 y=41 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=51 x=37 y=41 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=52 x=74 y=41 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=53 x=111 y=0 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=54 x=111 y=41 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=55 x=0 y=82 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=56 x=37 y=82 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15
+char id=57 x=74 y=82 width=37 height=41 xoffset=0 yoffset=0 xadvance=37 page=0 chnl=15

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "stop_font3",
+    "texture": "a2b1ab5c-63e5-4f2c-8241-da0ddf6131e2",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      338,
+      89
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      338,
+      89
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

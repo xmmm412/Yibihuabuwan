@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dt1-1_shadow",
+    "texture": "e9c25363-b1f3-4c8c-a2c7-b0d1ad6883bb",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      74,
+      109
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      74,
+      109
+    ],
+    "capInsets": [
+      19,
+      30,
+      24,
+      20
+    ]
+  }
+}

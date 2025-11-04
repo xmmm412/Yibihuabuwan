@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "mat_troi",
+    "texture": "81a6c781-6ab6-488a-8419-c2dcbaeca7c4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      223,
+      222
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      223,
+      222
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

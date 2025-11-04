@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xo_nuoc",
+    "texture": "f1df53c9-42ce-46c2-b190-99b5a50fe702",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      108,
+      96
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      108,
+      96
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

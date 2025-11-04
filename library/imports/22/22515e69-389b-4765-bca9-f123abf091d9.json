@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "seesaw",
+    "texture": "76c50794-8274-4ae0-ba36-b0c322b4c1db",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      491,
+      98
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      491,
+      98
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

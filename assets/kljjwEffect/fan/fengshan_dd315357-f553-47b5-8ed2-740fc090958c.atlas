@@ -1,0 +1,62 @@
+
+fengshan.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+001
+  rotate: true
+  xy: 421, 80
+  size: 126, 202
+  orig: 126, 202
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 813, 372
+  size: 126, 207
+  orig: 126, 207
+  offset: 0, 0
+  index: -1
+003
+  rotate: false
+  xy: 2, 2
+  size: 208, 204
+  orig: 208, 204
+  offset: 0, 0
+  index: -1
+004
+  rotate: false
+  xy: 212, 17
+  size: 207, 189
+  orig: 207, 189
+  offset: 0, 0
+  index: -1
+005
+  rotate: true
+  xy: 625, 88
+  size: 118, 189
+  orig: 118, 189
+  offset: 0, 0
+  index: -1
+feng
+  rotate: false
+  xy: 2, 336
+  size: 809, 162
+  orig: 809, 162
+  offset: 0, 0
+  index: -1
+feng3
+  rotate: false
+  xy: 2, 208
+  size: 751, 126
+  orig: 751, 126
+  offset: 0, 0
+  index: -1
+wb
+  rotate: false
+  xy: 421, 35
+  size: 109, 43
+  orig: 109, 43
+  offset: 0, 0
+  index: -1

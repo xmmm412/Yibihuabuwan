@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "vali_dong",
+    "texture": "d2868d7c-3755-4ba0-9d3d-68305623fc2d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      279,
+      236
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      279,
+      236
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

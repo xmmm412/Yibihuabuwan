@@ -1,0 +1,27 @@
+
+yinfu.png
+size: 114,111
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+爱心和音乐符/1
+  rotate: false
+  xy: 82, 59
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+爱心和音乐符/2
+  rotate: false
+  xy: 82, 2
+  size: 24, 55
+  orig: 24, 55
+  offset: 0, 0
+  index: -1
+爱心和音乐符/not nhac
+  rotate: false
+  xy: 2, 7
+  size: 78, 102
+  orig: 78, 102
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "lose_caidai",
+    "texture": "b6a57a10-5b75-477e-afb8-7d5ebd1da643",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      805,
+      172
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      805,
+      172
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

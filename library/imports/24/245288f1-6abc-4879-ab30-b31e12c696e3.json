@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ToastBg",
+    "texture": "75b28ea8-e277-4f56-9b07-9f582cc26414",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      130,
+      130
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      130,
+      130
+    ],
+    "capInsets": [
+      38,
+      33,
+      41,
+      38
+    ]
+  }
+}

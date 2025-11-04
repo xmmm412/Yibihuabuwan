@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "fengshan",
+    "texture": "a5b0d287-84dd-4746-8bac-b049f8ee5644",
+    "atlas": "",
+    "rect": [
+      2,
+      3,
+      1017,
+      495
+    ],
+    "offset": [
+      -1.5,
+      5.5
+    ],
+    "originalSize": [
+      1024,
+      512
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

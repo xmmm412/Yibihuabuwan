@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cua_mo_to",
+    "texture": "8a81bd62-f3ac-4b11-96c3-91f0d52c1815",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      49,
+      344
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      49,
+      344
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

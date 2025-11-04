@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xo_dung_tuyet",
+    "texture": "40b9b0d3-d335-47d9-8433-2424d2e7767b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      82,
+      98
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      82,
+      98
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

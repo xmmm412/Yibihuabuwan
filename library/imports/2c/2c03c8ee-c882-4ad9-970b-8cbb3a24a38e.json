@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "loadingFont",
+    "texture": "ab1fef37-0a0f-4ced-8d58-0dff21cebf71",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      143,
+      123
+    ],
+    "offset": [
+      -2.5,
+      0
+    ],
+    "originalSize": [
+      148,
+      123
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

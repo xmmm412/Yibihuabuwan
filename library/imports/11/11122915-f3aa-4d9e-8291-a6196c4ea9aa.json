@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "qian",
+    "texture": "917bf594-39a1-46a3-b1e8-66fe4918d5ce",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      124,
+      138
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      124,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

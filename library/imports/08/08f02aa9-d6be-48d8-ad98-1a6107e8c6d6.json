@@ -1,0 +1,510 @@
+{
+  "__type__": "sp.SkeletonData",
+  "_name": "cfganbing",
+  "_objFlags": 0,
+  "_native": "",
+  "_skeletonJson": {
+    "skeleton": {
+      "hash": "5NWfNgpH/cBRCyN7ih8RFlw3Ois",
+      "spine": "3.7.94",
+      "width": 278.48,
+      "height": 346.49,
+      "images": "./images/",
+      "audio": "E:/工作/spine文件/解救宝宝/盛放干冰"
+    },
+    "bones": [
+      {
+        "name": "root"
+      },
+      {
+        "name": "bone",
+        "parent": "root",
+        "x": 41.24,
+        "y": 66.37,
+        "scaleX": 1.352,
+        "scaleY": 1.352
+      },
+      {
+        "name": "bone2",
+        "parent": "root",
+        "x": 15.21,
+        "y": 11.09,
+        "scaleX": 1.914,
+        "scaleY": 1.914
+      },
+      {
+        "name": "bone3",
+        "parent": "root",
+        "x": -50.2,
+        "y": 11.53,
+        "scaleX": 1.149,
+        "scaleY": 1.149
+      },
+      {
+        "name": "bone4",
+        "parent": "root",
+        "x": -48.2,
+        "y": 75.45,
+        "scaleX": 1.281,
+        "scaleY": 1.281
+      },
+      {
+        "name": "bone5",
+        "parent": "root",
+        "x": -11.59,
+        "y": 5.74,
+        "scaleX": 2.449,
+        "scaleY": 2.449
+      },
+      {
+        "name": "bone6",
+        "parent": "root",
+        "x": 21.06,
+        "y": 9.03,
+        "scaleX": 1.149,
+        "scaleY": 1.149
+      },
+      {
+        "name": "bone7",
+        "parent": "root",
+        "x": 29.14,
+        "y": -87.93,
+        "scaleX": 1.149,
+        "scaleY": 1.149
+      },
+      {
+        "name": "bone8",
+        "parent": "root",
+        "x": -20.34,
+        "y": -84.25,
+        "scaleX": 1.914,
+        "scaleY": 1.914
+      },
+      {
+        "name": "bone9",
+        "parent": "root",
+        "x": 38.84,
+        "y": -32.99,
+        "scaleX": 1.149,
+        "scaleY": 1.149
+      }
+    ],
+    "slots": [
+      {
+        "name": "yw1",
+        "bone": "bone",
+        "attachment": "yw1"
+      },
+      {
+        "name": "yw4",
+        "bone": "bone4",
+        "attachment": "yw1"
+      },
+      {
+        "name": "yw5",
+        "bone": "bone5",
+        "attachment": "yw4"
+      },
+      {
+        "name": "yw2",
+        "bone": "bone2",
+        "attachment": "yw3"
+      },
+      {
+        "name": "yw8",
+        "bone": "bone8",
+        "attachment": "yw3"
+      },
+      {
+        "name": "yw3",
+        "bone": "bone3",
+        "attachment": "yw4"
+      },
+      {
+        "name": "yw9",
+        "bone": "bone9",
+        "attachment": "yw4"
+      },
+      {
+        "name": "yw7",
+        "bone": "bone7",
+        "attachment": "yw4"
+      },
+      {
+        "name": "yw6",
+        "bone": "bone6",
+        "attachment": "yw4"
+      },
+      {
+        "name": "U",
+        "bone": "root",
+        "attachment": "U"
+      }
+    ],
+    "skins": {
+      "default": {
+        "U": {
+          "U": {
+            "width": 260,
+            "height": 325
+          }
+        },
+        "yw1": {
+          "yw1": {
+            "scaleX": 0.741,
+            "scaleY": 0.825,
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw2": {
+          "yw1": {
+            "scaleX": 0.749,
+            "scaleY": 0.749,
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": 0.77,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": 5.88,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw3": {
+          "yw1": {
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "scaleX": 0.848,
+            "scaleY": 0.848,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw4": {
+          "yw1": {
+            "y": -10.03,
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -11.36,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -10.97,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "scaleX": 1.029,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw5": {
+          "yw1": {
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw6": {
+          "yw1": {
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "scaleX": 0.848,
+            "scaleY": 0.848,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw7": {
+          "yw1": {
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "scaleX": 0.848,
+            "scaleY": 0.848,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw8": {
+          "yw1": {
+            "scaleX": 0.749,
+            "scaleY": 0.749,
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": 0.77,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": 5.88,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "width": 113,
+            "height": 101
+          }
+        },
+        "yw9": {
+          "yw1": {
+            "width": 116,
+            "height": 122
+          },
+          "yw2": {
+            "y": -4.67,
+            "width": 123,
+            "height": 127
+          },
+          "yw3": {
+            "x": 5.45,
+            "y": -0.93,
+            "width": 125,
+            "height": 116
+          },
+          "yw4": {
+            "x": 8.85,
+            "y": 6.3,
+            "scaleX": 0.848,
+            "scaleY": 0.848,
+            "width": 113,
+            "height": 101
+          }
+        }
+      }
+    },
+    "animations": {
+      "cfganbing": {
+        "slots": {
+          "yw1": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw4"
+              },
+              {
+                "time": 0.1667,
+                "name": "yw1"
+              },
+              {
+                "time": 0.3333,
+                "name": "yw2"
+              },
+              {
+                "time": 0.5,
+                "name": "yw3"
+              },
+              {
+                "time": 0.6667,
+                "name": "yw4"
+              }
+            ]
+          },
+          "yw3": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw1"
+              }
+            ]
+          },
+          "yw4": {
+            "attachment": [
+              {
+                "time": 0.1667,
+                "name": "yw2"
+              },
+              {
+                "time": 0.3333,
+                "name": "yw3"
+              },
+              {
+                "time": 0.5,
+                "name": "yw4"
+              },
+              {
+                "time": 0.6667,
+                "name": "yw1"
+              }
+            ]
+          },
+          "yw5": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw3"
+              },
+              {
+                "time": 0.1667,
+                "name": "yw4"
+              },
+              {
+                "time": 0.3333,
+                "name": "yw1"
+              },
+              {
+                "time": 0.5,
+                "name": "yw2"
+              },
+              {
+                "time": 0.6667,
+                "name": "yw3"
+              }
+            ]
+          },
+          "yw6": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw1"
+              },
+              {
+                "time": 0.1667,
+                "name": "yw2"
+              },
+              {
+                "time": 0.3333,
+                "name": "yw3"
+              },
+              {
+                "time": 0.5,
+                "name": "yw4"
+              },
+              {
+                "time": 0.6667,
+                "name": "yw1"
+              }
+            ]
+          },
+          "yw7": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw1"
+              }
+            ]
+          },
+          "yw9": {
+            "attachment": [
+              {
+                "time": 0,
+                "name": "yw1"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "_atlasText": "\r\ncfganbing.png\r\nsize: 512,512\r\nformat: RGBA8888\r\nfilter: Linear,Linear\r\nrepeat: none\r\nU\r\n  rotate: false\r\n  xy: 2, 131\r\n  size: 260, 325\r\n  orig: 260, 325\r\n  offset: 0, 0\r\n  index: -1\r\nyw1\r\n  rotate: false\r\n  xy: 127, 7\r\n  size: 116, 122\r\n  orig: 116, 122\r\n  offset: 0, 0\r\n  index: -1\r\nyw2\r\n  rotate: false\r\n  xy: 2, 2\r\n  size: 123, 127\r\n  orig: 123, 127\r\n  offset: 0, 0\r\n  index: -1\r\nyw3\r\n  rotate: false\r\n  xy: 264, 340\r\n  size: 125, 116\r\n  orig: 125, 116\r\n  offset: 0, 0\r\n  index: -1\r\nyw4\r\n  rotate: false\r\n  xy: 264, 237\r\n  size: 113, 101\r\n  orig: 113, 101\r\n  offset: 0, 0\r\n  index: -1\r\n",
+  "textures": [
+    {
+      "__uuid__": "a9f81c0b-a302-4982-980e-bdb794877a90"
+    }
+  ],
+  "textureNames": [
+    "cfganbing.png"
+  ],
+  "scale": 1
+}

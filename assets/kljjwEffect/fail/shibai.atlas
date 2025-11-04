@@ -1,0 +1,146 @@
+
+shibai.png
+size: 4096,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ls1
+  rotate: false
+  xy: 2, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls2
+  rotate: false
+  xy: 364, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls3
+  rotate: false
+  xy: 2, 58
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls4
+  rotate: false
+  xy: 364, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls5
+  rotate: false
+  xy: 726, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls6
+  rotate: false
+  xy: 364, 58
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls7
+  rotate: false
+  xy: 726, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls8
+  rotate: false
+  xy: 1088, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+ls9
+  rotate: false
+  xy: 726, 58
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz1
+  rotate: false
+  xy: 1088, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz2
+  rotate: false
+  xy: 1450, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz3
+  rotate: false
+  xy: 1088, 58
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz4
+  rotate: false
+  xy: 1450, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz5
+  rotate: false
+  xy: 1812, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz6
+  rotate: false
+  xy: 1450, 58
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz7
+  rotate: false
+  xy: 1812, 380
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz8
+  rotate: false
+  xy: 2174, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+lsz9
+  rotate: false
+  xy: 2, 702
+  size: 360, 320
+  orig: 360, 320
+  offset: 0, 0
+  index: -1
+shuihua1
+  rotate: false
+  xy: 2, 2
+  size: 90, 54
+  orig: 90, 54
+  offset: 0, 0
+  index: -1
+shuihua2
+  rotate: false
+  xy: 1812, 321
+  size: 98, 57
+  orig: 98, 57
+  offset: 0, 0
+  index: -1

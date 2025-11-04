@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Challenge_txt_3",
+    "texture": "148bd81f-bf28-4ad4-9de4-987537fc4805",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      325,
+      80
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      325,
+      80
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

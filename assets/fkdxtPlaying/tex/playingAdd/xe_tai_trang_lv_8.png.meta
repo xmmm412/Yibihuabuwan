@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "034b1515-8d7d-4a8c-bb10-63fe2df99f9f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 595,
+  "height": 283,
+  "platformSettings": {},
+  "subMetas": {
+    "xe_tai_trang_lv_8": {
+      "ver": "1.0.6",
+      "uuid": "d349dbbc-4f48-453f-8374-9de706007b76",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "034b1515-8d7d-4a8c-bb10-63fe2df99f9f",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 595,
+      "height": 283,
+      "rawWidth": 595,
+      "rawHeight": 283,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

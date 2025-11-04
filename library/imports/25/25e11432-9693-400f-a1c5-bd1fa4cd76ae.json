@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ho_bang_vo_tan",
+    "texture": "fb81f312-194a-485d-a389-46b6506713d5",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      439,
+      214
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      439,
+      214
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

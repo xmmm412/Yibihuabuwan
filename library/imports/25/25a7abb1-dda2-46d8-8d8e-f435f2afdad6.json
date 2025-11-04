@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "kouhong",
+    "texture": "b220213e-95ac-4535-884a-f0ce141696e6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      54,
+      26
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      54,
+      26
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

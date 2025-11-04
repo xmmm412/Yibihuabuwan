@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "game_icon_bg",
+    "texture": "d6b030a6-a392-440b-8418-7902b977c25f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      169,
+      168
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      169,
+      168
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

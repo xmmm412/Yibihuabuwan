@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cfganbing",
+    "texture": "a9f81c0b-a302-4982-980e-bdb794877a90",
+    "atlas": "",
+    "rect": [
+      3,
+      3,
+      385,
+      452
+    ],
+    "offset": [
+      -60.5,
+      27
+    ],
+    "originalSize": [
+      512,
+      512
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

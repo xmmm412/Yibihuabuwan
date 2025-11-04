@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "stop_icon4",
+    "texture": "2810b9e8-4376-430d-802f-1b472c28b572",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      113,
+      91
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      113,
+      91
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

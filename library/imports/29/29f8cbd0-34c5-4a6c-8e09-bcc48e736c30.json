@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "toTable",
+    "texture": "d58b71e1-e6a0-40bd-bb7e-e77da108a5b7",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      139,
+      174
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      139,
+      174
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

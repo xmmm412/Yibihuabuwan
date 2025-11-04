@@ -1,0 +1,69 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "ball",
+    "root": {
+      "__id__": 1
+    },
+    "node": {
+      "__id__": 1
+    },
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "asyncLoadAssets": false,
+    "readonly": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "ball",
+    "_groupIndex": 15,
+    "groupIndex": 15,
+    "_components": [
+      {
+        "__type__": "cc.Sprite",
+        "node": {
+          "__id__": 1
+        },
+        "_materials": [
+          {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+          }
+        ],
+        "_spriteFrame": {
+          "__uuid__": "7dda27e0-58ed-4d26-8be3-c2deba994d4a"
+        }
+      },
+      {
+        "__type__": "cc.RigidBody",
+        "_gravityScale": 3,
+        "_angularDamping": 1,
+        "node": {
+          "__id__": 1
+        }
+      },
+      {
+        "__type__": "cc.PhysicsCircleCollider",
+        "_density": 10,
+        "_friction": 0.3,
+        "_radius": 20.7,
+        "node": {
+          "__id__": 1
+        }
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "ccBHct4m5I4Z1wilqsCgjO",
+      "root": {
+        "__id__": 1
+      }
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 41,
+      "height": 41
+    }
+  }
+]

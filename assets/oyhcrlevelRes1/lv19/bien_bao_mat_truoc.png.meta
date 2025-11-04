@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "078fdd22-9fad-4bf6-913c-f473efa80a85",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 166,
+  "height": 152,
+  "platformSettings": {},
+  "subMetas": {
+    "bien_bao_mat_truoc": {
+      "ver": "1.0.6",
+      "uuid": "77fd27e5-b54f-4eac-91b3-f35aaedd0bd7",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "078fdd22-9fad-4bf6-913c-f473efa80a85",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 166,
+      "height": 152,
+      "rawWidth": 166,
+      "rawHeight": 152,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

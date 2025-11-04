@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "game_dimian",
+    "texture": "48430a40-7092-4055-b50d-f2f69b8cf6f0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      739,
+      109
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      739,
+      109
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

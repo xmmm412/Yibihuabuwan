@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cua_lv_5",
+    "texture": "50b35c47-02dc-44e7-8098-99fb5cc1f66a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      144,
+      247
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      144,
+      247
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

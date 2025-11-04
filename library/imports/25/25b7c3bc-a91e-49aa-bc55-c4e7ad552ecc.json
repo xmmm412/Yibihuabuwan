@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "pf_icon1",
+    "texture": "3efa7c4c-a860-4a72-ad53-c7491df18efa",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      68,
+      103
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      68,
+      103
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zjm_02",
+    "texture": "06ccab5e-8a6c-42dc-8c08-a6236810f598",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      94,
+      97
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      94,
+      97
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

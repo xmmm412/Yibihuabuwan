@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "game_pifu",
+    "texture": "c6b74df8-d1ab-40a4-938e-ba95e61df106",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      72,
+      34
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      72,
+      34
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "vet_nut_3",
+    "texture": "598482a8-f04f-4980-b475-e3a5428f3bcb",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      424,
+      221
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      424,
+      221
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

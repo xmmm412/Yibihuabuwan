@@ -1,0 +1,80 @@
+var e = require;
+var t = module;
+var o = exports;
+var _r34,
+    n =
+        (this && this.__extends) ||
+        ((_r34 = function r(e, t) {
+            return (_r34 =
+                Object.setPrototypeOf ||
+                ({__proto__: []} instanceof Array &&
+                    function (e, t) {
+                        e.__proto__ = t;
+                    }) ||
+                function (e, t) {
+                    for (var o in t) {
+                        Object.prototype.hasOwnProperty.call(t, o) && (e[o] = t[o]);
+                    }
+                })(e, t);
+        }),
+        function (e, t) {
+            function o() {
+                this.constructor = e;
+            }
+            _r34(e, t), (e.prototype = null === t ? Object.create(t) : ((o.prototype = t.prototype), new o()));
+        }),
+    a =
+        (this && this.__decorate) ||
+        function (e, t, o, r) {
+            var n,
+                a = arguments.length,
+                c = a < 3 ? t : null === r ? (r = Object.getOwnPropertyDescriptor(t, o)) : r;
+            if (
+                "object" == (typeof Reflect === "undefined" ? "undefined" : typeof Reflect) &&
+                "function" == typeof Reflect.decorate
+            )
+                c = Reflect.decorate(e, t, o, r);
+            else
+                for (var i = e.length - 1; i >= 0; i--) {
+                    (n = e[i]) && (c = (a < 3 ? n(c) : a > 3 ? n(t, o, c) : n(t, o)) || c);
+                }
+            return a > 3 && c && Object.defineProperty(t, o, c), c;
+        };
+Object.defineProperty(o, "__esModule", {value: !0});
+var c = e("gameSaveHCRGameConfig"),
+    i = e("gameSaveHCRMan"),
+    p = e("gameSaveHCRMonster"),
+    u = e("gameSaveHCRLevelBase"),
+    l = cc._decorator,
+    s = l.ccclass,
+    f = l.property,
+    v = (function (e) {
+        function t() {
+            var t = (null !== e && e.apply(this, arguments)) || this;
+            return (t.manScript = null), (t.monsterScript = null), t;
+        }
+        return (
+            n(t, e),
+            (t.prototype.doLvSpecialLogic = function () {
+                this.monsterScript.doShoot();
+            }),
+            (t.prototype.checkGameEndStatu = function () {
+                var e = this.manScript._isAlive ? u.OVER_STATU.SUCCESS : u.OVER_STATU.FAIL;
+                return (
+                    this.passCondition == u.PASS_CONDITION.TOUCH
+                        ? (this.manScript.otherGroup != c.ELEM_GROUNP.FOOD &&
+                              null != this.manScript.otherGroup &&
+                              this.manScript.otherGroup != c.ELEM_GROUNP.LINE) ||
+                          (e = this.manScript._isAlive ? u.OVER_STATU.FAIL : u.OVER_STATU.SUCCESS)
+                        : this.passCondition == u.PASS_CONDITION.CHUANYUE
+                        ? (e = this.manScript._isLine >= 3 ? u.OVER_STATU.SUCCESS : u.OVER_STATU.FAIL)
+                        : (this.passCondition, u.PASS_CONDITION.STOP),
+                    e
+                );
+            }),
+            a([f(i.default)], t.prototype, "manScript", void 0),
+            a([f(p.default)], t.prototype, "monsterScript", void 0),
+            a([s], t)
+        );
+    })(u.default);
+o.default = v;

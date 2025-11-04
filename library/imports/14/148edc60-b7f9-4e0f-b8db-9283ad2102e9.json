@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ao_mua_trong_tiem",
+    "texture": "c7801ac5-897e-4d92-a19e-288acc3841c4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      137,
+      176
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      137,
+      176
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

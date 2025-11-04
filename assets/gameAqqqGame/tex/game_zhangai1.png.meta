@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1fc24c6f-a8c7-4f95-830c-72ddbedafaf6",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 40,
+  "height": 8,
+  "platformSettings": {},
+  "subMetas": {
+    "game_zhangai1": {
+      "ver": "1.0.6",
+      "uuid": "19d8c0f7-dc45-4cd6-9387-2b818db4c450",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1fc24c6f-a8c7-4f95-830c-72ddbedafaf6",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 40,
+      "height": 8,
+      "rawWidth": 40,
+      "rawHeight": 8,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "skinBig",
+    "texture": "5676ac5c-d052-4f93-83d1-ab1995201f42",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      1024,
+      2048
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      1024,
+      2048
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

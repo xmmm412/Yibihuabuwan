@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "main_icon_exit",
+    "texture": "ef3d81a9-258a-4825-95a7-32729c28dfb4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      131,
+      138
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      131,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

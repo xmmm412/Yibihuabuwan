@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a8d2a5ec-fdf1-4d3d-87e9-6ee92f58691c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 444,
+  "height": 38,
+  "platformSettings": {},
+  "subMetas": {
+    "game_xinshou": {
+      "ver": "1.0.6",
+      "uuid": "709d6c1f-3b80-4008-99b1-30db1f90ac6f",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a8d2a5ec-fdf1-4d3d-87e9-6ee92f58691c",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 444,
+      "height": 38,
+      "rawWidth": 444,
+      "rawHeight": 38,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

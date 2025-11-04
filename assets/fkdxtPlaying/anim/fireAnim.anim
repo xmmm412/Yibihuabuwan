@@ -1,0 +1,1 @@
+{"__type__":"cc.AnimationClip","_name":"fireAnim","_duration":0.25,"curveData":{"comps":{"cc.Sprite":{"fillRange":[{"frame":0,"value":0},{"frame":0.18333333333333332,"value":-0.8},{"frame":0.25,"value":-1}]}}}}

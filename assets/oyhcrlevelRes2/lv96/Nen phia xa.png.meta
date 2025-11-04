@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "06225755-4217-4880-92d7-22c564b44e45",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 32,
+  "height": 74,
+  "platformSettings": {},
+  "subMetas": {
+    "Nen phia xa": {
+      "ver": "1.0.6",
+      "uuid": "8fe8a129-4c7d-4e0c-9c27-658f47644576",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "06225755-4217-4880-92d7-22c564b44e45",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 32,
+      "height": 74,
+      "rawWidth": 32,
+      "rawHeight": 74,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

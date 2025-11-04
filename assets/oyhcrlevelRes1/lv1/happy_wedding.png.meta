@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "907fc1fb-caa1-4f1c-9047-f97bab006a30",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 260,
+  "height": 169,
+  "platformSettings": {},
+  "subMetas": {
+    "happy_wedding": {
+      "ver": "1.0.6",
+      "uuid": "1c36dfa4-72b4-41d6-83f5-39c82e5a46d6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "907fc1fb-caa1-4f1c-9047-f97bab006a30",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 260,
+      "height": 169,
+      "rawWidth": 260,
+      "rawHeight": 169,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

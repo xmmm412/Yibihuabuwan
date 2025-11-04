@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "choose_fanye2",
+    "texture": "315f83b1-de02-4e61-a87a-3952ceb8d752",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      34,
+      20
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      34,
+      20
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

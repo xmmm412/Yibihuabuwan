@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "lo_suoi_after",
+    "texture": "c881bd59-1645-4b56-983a-65d8a847db1a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      195,
+      167
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      195,
+      167
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

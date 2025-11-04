@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "quan2",
+    "texture": "0cd4597f-88fa-4f65-b3cc-08d0925ca14c",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      212,
+      59
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      212,
+      59
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
