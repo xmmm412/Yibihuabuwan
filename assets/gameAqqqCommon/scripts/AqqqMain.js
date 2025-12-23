@@ -1,3 +1,5 @@
+const { subGame } = require("./SubGame");
+
 var e = require;
 var t = module;
 var o = exports;
@@ -68,12 +70,13 @@ var a = e("LyConcealAdConfig"),
             i(t, e),
             (t.prototype.onLoad = function () {
                 var e = this;
+                f.AqqqGameSound.init();
                 p.AqqqGameGoods.init(),
                     this.node.on("gameStart", this.gameStart, this),
                     this.scheduleOnce(function () {
                         e.partical.active = !0;
                     }, 0.4),
-                    r.Core.PlatformCtrl.openBanner(),
+                    // r.Core.PlatformCtrl.openBanner(),
                     s.AllGameDatas.IS_HJ
                         ? (this.hejiNodes.active = !1)
                         : ((this.exitNode.active = !1),
@@ -81,10 +84,20 @@ var a = e("LyConcealAdConfig"),
                               d.BUNDLE_NAMES.COMMON,
                               "Common/tex/logo",
                               function (t) {
-                                  e.logoSprite.spriteFrame = t;
+                                //   e.logoSprite.spriteFrame = t;
                               },
                               cc.SpriteFrame
                           ));
+                        //   this.startBtnClick();
+                subGame.getLevel("LOVEBALLS",(levelCount)=>
+                {
+                    u.default.currentLvlNum=levelCount;
+                    console.log("关卡：",u.default.currentLvlNum);
+                    this.enterGame();
+                })
+                // u.default.currentLvlNum=1;
+                // console.log("关卡：",u.default.currentLvlNum);
+                // this.enterGame();
             }),
             (t.prototype.start = function () {
                 this.processData(),
@@ -95,12 +108,12 @@ var a = e("LyConcealAdConfig"),
                 this.node.off("gameStart", this.gameStart, this);
             }),
             (t.prototype.startBtnClick = function () {
-                var e = this;
-                f.AqqqGameSound.playButtonEffect(),
-                    r.Core.ResLoader.load(l.AQQQ_BUNDLE_NAMES.MAIN, "prefab/chapterView", function (t) {
-                        var o = cc.instantiate(t);
-                        e.node.addChild(o);
-                    });
+                // var e = this;
+                // f.AqqqGameSound.playButtonEffect(),
+                //     r.Core.ResLoader.load(l.AQQQ_BUNDLE_NAMES.MAIN, "prefab/chapterView", function (t) {
+                //         var o = cc.instantiate(t);
+                //         e.node.addChild(o);
+                //     });
             }),
             (t.prototype.skinBtnClick = function () {
                 var e = this;
@@ -140,9 +153,22 @@ var a = e("LyConcealAdConfig"),
                 this.gold.string = e.toString();
             }),
             (t.prototype.gameStart = function (e) {
-                (u.default.currentLvlNum = e.detail),
-                    r.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.click_begin_aqqq),
+                // (u.default.currentLvlNum = 1),
+                console.log("关卡数",e.detail);
+                    // r.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.click_begin_aqqq),
                     cc.director.loadScene("aqqqGame");
+            }),
+            (t.prototype.enterGame= function () {
+                // var lastLevel=1;
+                // var lastLevel=cc.sys.localStorage.getItem("lastLevel");
+                // var curLevel=lastLevel;
+                // (u.default.currentLvlNum = curLevel),
+                // console.log("关卡数",curLevel);
+                // subGame.getLevel("LOVEBALLS",(levelCount)=>
+                // {
+                //     u.default.currentLvlNum=levelCount;
+                // })
+                cc.director.loadScene("aqqqGame");
             }),
             (t.prototype.onClickExit = function () {
                 f.AqqqGameSound.playButtonEffect(),

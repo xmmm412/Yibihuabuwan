@@ -116,8 +116,8 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1080,
-      "height": 1920
+      "width": 720,
+      "height": 1600
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -128,8 +128,8 @@
       "__type__": "TypedArray",
       "ctor": "Float64Array",
       "array": [
-        540,
-        960,
+        360,
+        800,
         0,
         0,
         0,
@@ -279,8 +279,8 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1080,
-      "height": 2248
+      "width": 720,
+      "height": 1928
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -332,7 +332,7 @@
     "_srcBlendFactor": 770,
     "_dstBlendFactor": 771,
     "_spriteFrame": {
-      "__uuid__": "8e524066-b293-4ca0-bf92-d0716cea2d75"
+      "__uuid__": "66859c71-7d57-4fe8-81ab-d43d319ae8a2"
     },
     "_type": 0,
     "_sizeMode": 0,
@@ -383,7 +383,7 @@
       "__id__": 2
     },
     "_children": [],
-    "_active": true,
+    "_active": false,
     "_components": [
       {
         "__id__": 9
@@ -595,8 +595,8 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 600,
-      "height": 48
+      "width": 500,
+      "height": 50
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -608,7 +608,7 @@
       "ctor": "Float64Array",
       "array": [
         0,
-        -93.501,
+        0,
         0,
         0,
         0,
@@ -635,7 +635,7 @@
   {
     "__type__": "cc.Node",
     "_name": "bar",
-    "_objFlags": 512,
+    "_objFlags": 0,
     "_parent": {
       "__id__": 12
     },
@@ -664,19 +664,19 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 0,
-      "height": 40
+      "width": 485,
+      "height": 38
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
-      "x": 0,
+      "x": 0.5,
       "y": 0.5
     },
     "_trs": {
       "__type__": "TypedArray",
       "ctor": "Float64Array",
       "array": [
-        -296,
+        0,
         0,
         0,
         0,
@@ -709,7 +709,7 @@
       "__id__": 13
     },
     "_children": [],
-    "_active": true,
+    "_active": false,
     "_components": [
       {
         "__id__": 15
@@ -841,7 +841,7 @@
     "_srcBlendFactor": 770,
     "_dstBlendFactor": 771,
     "_spriteFrame": {
-      "__uuid__": "1d9da269-5a9c-4042-a11e-a195dfad68ea"
+      "__uuid__": "3d9aa7d2-8281-4389-906a-debe1cb3eb45"
     },
     "_type": 1,
     "_sizeMode": 0,
@@ -868,7 +868,7 @@
     "alignMode": 1,
     "_target": null,
     "_alignFlags": 8,
-    "_left": 4,
+    "_left": 7.5,
     "_right": 0,
     "_top": 0,
     "_bottom": 0,
@@ -900,7 +900,7 @@
     "_srcBlendFactor": 770,
     "_dstBlendFactor": 771,
     "_spriteFrame": {
-      "__uuid__": "893aa6e7-0d39-4471-96c8-d094296d3d5c"
+      "__uuid__": "da377707-4600-4acc-ac43-39a8cb7a902f"
     },
     "_type": 1,
     "_sizeMode": 0,
@@ -924,12 +924,12 @@
       "__id__": 12
     },
     "_enabled": true,
-    "_N$totalLength": 592,
+    "_N$totalLength": 485,
     "_N$barSprite": {
       "__id__": 17
     },
     "_N$mode": 0,
-    "_N$progress": 0,
+    "_N$progress": 1,
     "_N$reverse": false,
     "_id": "303L2ZTNBHppavAOc8Ot+/"
   },
@@ -951,15 +951,15 @@
     "_opacity": 255,
     "_color": {
       "__type__": "cc.Color",
-      "r": 123,
-      "g": 152,
-      "b": 255,
+      "r": 0,
+      "g": 0,
+      "b": 0,
       "a": 255
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 86.72,
-      "height": 75.6
+      "width": 63.22,
+      "height": 56.7
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -971,7 +971,7 @@
       "ctor": "Float64Array",
       "array": [
         0,
-        -29.174,
+        -57.813,
         0,
         0,
         0,
@@ -1012,11 +1012,13 @@
     "_dstBlendFactor": 771,
     "_string": "0%",
     "_N$string": "0%",
-    "_fontSize": 60,
-    "_lineHeight": 60,
+    "_fontSize": 45,
+    "_lineHeight": 45,
     "_enableWrapText": true,
-    "_N$file": null,
-    "_isSystemFontUsed": true,
+    "_N$file": {
+      "__uuid__": "7390afc2-0cbe-4374-862f-1b7f052168f3"
+    },
+    "_isSystemFontUsed": false,
     "_spacingX": 0,
     "_batchAsBitmap": false,
     "_styleFlags": 1,
@@ -1227,8 +1229,8 @@
     "_enabled": true,
     "_designResolution": {
       "__type__": "cc.Size",
-      "width": 1080,
-      "height": 1920
+      "width": 720,
+      "height": 1600
     },
     "_fitWidth": true,
     "_fitHeight": false,

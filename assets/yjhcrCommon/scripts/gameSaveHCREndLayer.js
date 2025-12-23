@@ -72,7 +72,7 @@ var c = e("LyConcealAdConfig"),
             (t.prototype.onEnable = function () {
                 var e = this;
                 r.Core.PlatformCtrl.openConcealAd(c.LyConcealAdConfig.enter_end_yjhcr),
-                    r.Core.PlatformCtrl.openBanner(),
+                    // r.Core.PlatformCtrl.openBanner(),
                     this.showGameLabel(),
                     setTimeout(function () {
                         e.showExpressAd();
@@ -87,7 +87,7 @@ var c = e("LyConcealAdConfig"),
                 r.Core.PlatformCtrl.showExpressAd(e.width, e.height, e.posY);
             }),
             (t.prototype.onDisable = function () {
-                r.Core.PlatformCtrl.closeBanner();
+                // r.Core.PlatformCtrl.closeBanner();
             }),
             (t.prototype.showGameLabel = function () {
                 var e = m.default.getManager(m.GAME_STATU.GAME).level - 1;

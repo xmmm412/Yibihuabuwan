@@ -80,10 +80,11 @@ var w = c("Core"),
                     }
                     switch (((this._nowStatu = c), this._nowStatu)) {
                         case n.GAME_STATU.HOME:
-                            w.Core.PlatformCtrl.openBanner(), (a.active = !0), (e.active = !1);
+                            // w.Core.PlatformCtrl.openBanner(), 
+                            (a.active = !0), (e.active = !1);
                             break;
                         case n.GAME_STATU.GAME:
-                            w.Core.PlatformCtrl.closeBanner(),
+                            // w.Core.PlatformCtrl.closeBanner(),
                                 (a.active = !1),
                                 (e.active = !0),
                                 n.default.hideSelectLvLayer(),

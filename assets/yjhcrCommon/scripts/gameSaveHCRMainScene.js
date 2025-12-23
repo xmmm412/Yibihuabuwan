@@ -83,14 +83,14 @@ var c = e("AllGameConfigs"),
                     }
                     switch (((this._nowStatu = e), this._nowStatu)) {
                         case l.GAME_STATU.HOME:
-                            r.Core.PlatformCtrl.openBanner(),
+                            // r.Core.PlatformCtrl.openBanner(),
                                 (o.active = !0),
                                 (i.active = !1),
                                 this.mHomeManager.updateUI(),
                                 l.default.updateSelectLvLayer();
                             break;
                         case l.GAME_STATU.GAME:
-                            r.Core.PlatformCtrl.closeBanner(),
+                            // r.Core.PlatformCtrl.closeBanner(),
                                 (o.active = !1),
                                 (i.active = !0),
                                 this.mGameManager.gameBegin(t);

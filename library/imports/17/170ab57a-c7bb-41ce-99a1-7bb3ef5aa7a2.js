@@ -55,14 +55,16 @@ var c = e("LyConcealAdConfig"),
       this.videoSpNode.active = r.Core.PlatformCtrl.checkIsVideo(c.LyConcealAdConfig.all_video);
     }, t.prototype.onEnable = function () {
       var e = this;
-      r.Core.PlatformCtrl.openConcealAd(c.LyConcealAdConfig.enter_end_yjhcr), r.Core.PlatformCtrl.openBanner(), this.showGameLabel(), setTimeout(function () {
+      r.Core.PlatformCtrl.openConcealAd(c.LyConcealAdConfig.enter_end_yjhcr),
+      // r.Core.PlatformCtrl.openBanner(),
+      this.showGameLabel(), setTimeout(function () {
         e.showExpressAd();
       }, 20);
     }, t.prototype.showExpressAd = function () {
       var e = r.Core.LyUtils.getNativeAdMsg(this.adNativeNode.width, this.adNativeNode.height, this.adNativeNode.y);
       r.Core.PlatformCtrl.showExpressAd(e.width, e.height, e.posY);
     }, t.prototype.onDisable = function () {
-      r.Core.PlatformCtrl.closeBanner();
+      // r.Core.PlatformCtrl.closeBanner();
     }, t.prototype.showGameLabel = function () {
       var e = m["default"].getManager(m.GAME_STATU.GAME).level - 1;
       console.log("lv = ", e);

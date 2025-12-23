@@ -76,7 +76,7 @@ var a = e("LyConcealAdConfig"),
             i(t, e),
             (t.prototype.onLoad = function () {
                 var e = d.default.SKINNum;
-                s.Core.PlatformCtrl.getPlatformType() == c.PLATFORM.TouTiaoGame && (e = d.default.SKINNum - 2);
+                // s.Core.PlatformCtrl.getPlatformType() == c.PLATFORM.TouTiaoGame && (e = d.default.SKINNum - 2);
                 for (var t = 0; t < e; t++) {
                     this.nodeArr.push(cc.instantiate(this.skinItem));
                 }
@@ -86,7 +86,7 @@ var a = e("LyConcealAdConfig"),
             }),
             (t.prototype.start = function () {
                 var e = d.default.SKINNum;
-                s.Core.PlatformCtrl.getPlatformType() == c.PLATFORM.TouTiaoGame && (e = d.default.SKINNum - 2);
+                // s.Core.PlatformCtrl.getPlatformType() == c.PLATFORM.TouTiaoGame && (e = d.default.SKINNum - 2);
                 for (var t = Math.floor((e + 7) / 8), o = 0, n = null, i = null, r = 0; r < t; r++) {
                     (n = cc.instantiate(this.page)), this.pageView.addPage(n), (o = 8 * (r + 1) <= e ? 8 * (r + 1) : e);
                     for (var a = 8 * r; a < o; a++) {

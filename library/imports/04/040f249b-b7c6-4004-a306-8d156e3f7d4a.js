@@ -4,65 +4,115 @@ cc._RF.push(module, '040f2Sbt8ZABKMGjRVuP31K', 'AqqqGameSound');
 
 "use strict";
 
+// const { subGame } = require("./SubGame");
+
 var e = require;
 var t = module;
 var o = exports;
 Object.defineProperty(o, "__esModule", {
   value: !0
-}), o.AqqqGameSound = void 0;
+});
+o.AqqqGameSound = void 0;
 var n = e("Core"),
   i = e("AllGameConfigs"),
   c = function () {
     function e() {}
-    return e.init = function () {}, e.switchOn = function () {
+    // e();
+    e.sound = 1;
+    e.music = 1;
+    e.init = function () {
+      subGame.getSoundVolume(function (soundVolume) {
+        e.sound = soundVolume;
+        console.log("音效大小：", e.sound);
+      });
+      subGame.getMusicVolume(function (musicVolume) {
+        e.music = musicVolume;
+        console.log("音乐大小：", e.music);
+      });
+    };
+    e.switchOn = function () {
       this.soundSwitch || (this.soundSwitch = !0, this.playMusic(this.musicClip));
-    }, e.switchOff = function () {
+    };
+    e.switchOff = function () {
       this.soundSwitch && (this.soundSwitch = !1, this.stopAll());
-    }, e.getSwitch = function () {
+    };
+    e.getSwitch = function () {
       return this.soundSwitch;
-    }, e.stopAll = function () {
+    };
+    e.stopAll = function () {
       this.stopdMusic(), this.stopAllEffects();
-    }, e.pauseAll = function () {
+    };
+    e.pauseAll = function () {
       this.pauseMusic(), this.pauseAllEffects();
-    }, e.resumeAll = function () {
+    };
+    e.resumeAll = function () {
       this.resumeMusic(), this.resumeAllEffects();
-    }, e.playButtonEffect = function () {
+    };
+    e.playButtonEffect = function () {
+      if (e.sound == 0) return;
       n.Core.AudioManager.playLocalEffect(i.AQQQ_BUNDLE_NAMES.COMMON, "audio/Button");
-    }, e.forcePlayMusic = function () {
+    };
+    e.forcePlayMusic = function () {
+      if (e.music == 0) return;
       n.Core.AudioManager.playLocalMusic(i.AQQQ_BUNDLE_NAMES.COMMON, "audio/BGM");
-    }, e.playMusic = function (e, t) {
+    };
+    e.playMusic = function (e, t) {
+      if (e.music == 0) return;
       return this.getSwitch() && this.musicClip != e ? (this.stopdMusic(), this.musicStatus = 1, null != t && null != t || (t = !0), this.musicClip = e, this.musicAudioId = cc.audioEngine.playMusic(e, t), this.musicAudioId) : -1;
-    }, e.getMusicVolume = function () {
+    };
+    e.getMusicVolume = function () {
       return this.musicVolume;
-    }, e.setMusicVolume = function () {
+    };
+    e.setMusicVolume = function () {
       cc.audioEngine.setMusicVolume(this.musicVolume);
-    }, e.isMusicPlaying = function () {
+    };
+    e.isMusicPlaying = function () {
       return !(!this.getSwitch() || 0 == this.musicStatus) && null != this.musicClip;
-    }, e.stopdMusic = function () {
+    };
+    e.stopdMusic = function () {
       this.musicStatus = 0, this.musicClip = null, cc.audioEngine.stopMusic();
-    }, e.pauseMusic = function () {
+    };
+    e.pauseMusic = function () {
       this.musicStatus = 2, cc.audioEngine.pauseMusic();
-    }, e.resumeMusic = function () {
+    };
+    e.resumeMusic = function () {
       cc.audioEngine.resumeMusic();
-    }, e.playEffect = function (e) {
-      return this.getSwitch() ? cc.audioEngine.playEffect(e, !1) : -1;
-    }, e.getEffectsVolume = function () {
+    };
+    e.playEffect = function (e) {
+      return e.sound == 1 ? cc.audioEngine.playEffect(e, !1) : -1;
+    };
+    e.getEffectsVolume = function () {
       return this.effectVolume;
-    }, e.setEffectsVolume = function (e) {
+    };
+    e.setEffectsVolume = function (e) {
       this.effectVolume = e;
-    }, e.stopEffect = function (e) {
+    };
+    e.stopEffect = function (e) {
       cc.audioEngine.stopEffect(e);
-    }, e.pauseEffects = function (e) {
+    };
+    e.pauseEffects = function (e) {
       cc.audioEngine.pauseEffect(e);
-    }, e.resumeEffects = function (e) {
+    };
+    e.resumeEffects = function (e) {
       cc.audioEngine.resumeEffect(e);
-    }, e.stopAllEffects = function () {
+    };
+    e.stopAllEffects = function () {
       cc.audioEngine.stopAllEffects();
-    }, e.pauseAllEffects = function () {
+    };
+    e.pauseAllEffects = function () {
       cc.audioEngine.pauseAllEffects();
-    }, e.resumeAllEffects = function () {
+    };
+    e.resumeAllEffects = function () {
       cc.audioEngine.resumeAllEffects();
-    }, e.soundSwitch = !0, e.musicClip = null, e.musicAudioId = -1, e.musicStatus = 0, e.musicVolume = 1, e.effectVolume = 1, e.isInited = !1, e;
+    };
+    e.soundSwitch = !0;
+    e.musicClip = null;
+    e.musicAudioId = -1;
+    e.musicStatus = 0;
+    e.musicVolume = 1;
+    e.effectVolume = 1;
+    e.isInited = !1;
+    return e;
   }();
 o.AqqqGameSound = c;
 

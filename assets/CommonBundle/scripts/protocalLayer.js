@@ -56,10 +56,10 @@ var a = t("Core"),
                 this.updateContent();
             }),
             (e.prototype.onEnable = function () {
-                a.Core.PlatformCtrl.closeBanner();
+                // a.Core.PlatformCtrl.closeBanner();
             }),
             (e.prototype.onDisable = function () {
-                a.Core.PlatformCtrl.openBanner();
+                // a.Core.PlatformCtrl.openBanner();
             }),
             (e.prototype.updateContent = function () {
                 var t = this;

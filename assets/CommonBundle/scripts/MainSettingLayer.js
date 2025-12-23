@@ -70,11 +70,11 @@ var a = t("LyConcealAdConfig"),
                     this.setSwitchUI(this._musicSwitchNode, t), this.setSwitchUI(this._effectSwitchNode, e);
                 }),
                 (e.prototype.onEnable = function () {
-                    c.Core.PlatformCtrl.openBanner(),
+                    // c.Core.PlatformCtrl.openBanner(),
                         c.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_main_setting);
                 }),
                 (e.prototype.onDisable = function () {
-                    c.Core.PlatformCtrl.closeBanner();
+                    // c.Core.PlatformCtrl.closeBanner();
                 }),
                 (e.prototype.registerBtnEvent = function () {
                     this.addButtonListener("layer/btnExit", this, this.onClickExit),

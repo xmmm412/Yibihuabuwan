@@ -7,6 +7,8 @@ cc._RF.push(module, '283eb9fgjhEH7rdAe+QXG5o', 'AqqqGame');
 var e = require;
 var t = module;
 var o = exports;
+var _require = require("./SubGame"),
+  subGame = _require.subGame;
 var _n5,
   i = void 0 && (void 0).__extends || (_n5 = function n(e, t) {
     return (_n5 = Object.setPrototypeOf || {
@@ -51,35 +53,64 @@ var a = e("LyConcealAdConfig"),
   q = function (e) {
     function t() {
       var t = null !== e && e.apply(this, arguments) || this;
-      return t.gameLogic = null, t.pauseView = null, t.winNode = null, t.failNode = null, t.title = null, t.heart = null, t.game_icon_bgSkin = null, t.game_shuzi_bg = null, t.ttVideoIcon = null, t.doubleHandle = null, t.mStrADbanner = "banner", t.mStrADpause = "pause", t.mStrADfail = "level_fail", t.mStrADwin = "level_win", t.mStrADts = "game_tips", t.mStrADpf = "game_pf", t.mStrADdouble = "game_double", t;
+      return t.gameLogic = null, t.pauseView = null, t.winNode = null, t.failNode = null, t.winRole = null, t.failRole = null, t.caidai = null, t.title = null, t.heart = null, t.game_icon_bgSkin = null, t.game_shuzi_bg = null, t.ttVideoIcon = null, t.doubleHandle = null, t.mStrADbanner = "banner", t.mStrADpause = "pause", t.mStrADfail = "level_fail", t.mStrADwin = "level_win", t.mStrADts = "game_tips", t.mStrADpf = "game_pf", t.mStrADdouble = "game_double", t;
     }
     return i(t, e), t.prototype.onLoad = function () {
       this.node.on("win", this.win, this), this.node.on("fail", this.fail, this), this.heart.node.zIndex = 10;
     }, t.prototype.start = function () {
-      this.loadGame(), s.Core.PlatformCtrl.closeBanner(), s.Core.PlatformCtrl.getPlatformType() != r.PLATFORM.TouTiaoGame || l.AllGameDatas.IS_HJ ? (this.ttVideoIcon.active = !1, this.game_shuzi_bg.active = !0, this.game_icon_bgSkin.active = !0) : (this.game_shuzi_bg.active = !1, this.game_icon_bgSkin.active = !1, this.ttVideoIcon.active = !0);
+      this.loadGame();
+      // s.Core.PlatformCtrl.closeBanner(),
+      // s.Core.PlatformCtrl.getPlatformType() != r.PLATFORM.TouTiaoGame || l.AllGameDatas.IS_HJ
+      // ? ((this.ttVideoIcon.active = !1),
+      //   (this.game_shuzi_bg.active = !0))
+      // : ((this.game_shuzi_bg.active = !1),
+      //   (this.game_icon_bgSkin.active = !1),
+      //   (this.ttVideoIcon.active = !0));
     }, t.prototype.onDestroy = function () {
-      this.node.off("win", this.win, this), this.node.off("fail", this.fail, this), s.Core.PlatformCtrl.openBanner();
+      this.node.off("win", this.win, this), this.node.off("fail", this.fail, this);
+      // s.Core.PlatformCtrl.openBanner();
     }, t.prototype.btnClick = function () {
       h.AqqqGameSound.playButtonEffect();
     }, t.prototype.share = function () {}, t.prototype.trySkin = function () {
       var e = this;
-      s.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.all_video, function (t) {
-        if (t) {
-          for (var o = [], n = s.Core.PlatformCtrl.getPlatformType() == r.PLATFORM.TouTiaoGame, i = 0; i < u["default"].SKINNum; i++) {
-            if (p.AqqqGameGoods.getGoodsNum(p.AqqqGameGoods.GoodsId_Skin_1 + i) < 1) {
-              var c = i + 1;
-              if (n && (2 == c || 9 == c || 10 == c || 1 == c)) continue;
-              o.push(c);
-            }
+      subGame.showVideo(function (status) {
+        console.log("广告结束,获得奖励" + status);
+        for (var o = [], n = s.Core.PlatformCtrl.getPlatformType() == r.PLATFORM.TouTiaoGame, i = 0; i < u["default"].SKINNum; i++) {
+          if (p.AqqqGameGoods.getGoodsNum(p.AqqqGameGoods.GoodsId_Skin_1 + i) < 1) {
+            var c = i + 1;
+            if (n && (2 == c || 9 == c || 10 == c || 1 == c)) continue;
+            o.push(c);
           }
-          o.length > 0 && (c = o[Math.floor(Math.random() * o.length)], e.gameLogic.changeSkin(c));
-        } else u["default"].showToast("需要看完视频才能获得皮肤试用哦！");
-      }, function () {
-        u["default"].showToast("暂无广告");
-      });
+        }
+        o.length > 0 && (c = o[Math.floor(Math.random() * o.length)], e.gameLogic.changeSkin(c));
+      }, " ");
+
+      // s.Core.PlatformCtrl.openConcealAd(
+      //     a.LyConcealAdConfig.all_video,
+      //     function (t) {
+      //         if (t) {
+      //             for (
+      //                 var o = [], n = s.Core.PlatformCtrl.getPlatformType() == r.PLATFORM.TouTiaoGame, i = 0;
+      //                 i < u.default.SKINNum;
+      //                 i++
+      //             ) {
+      //                 if (p.AqqqGameGoods.getGoodsNum(p.AqqqGameGoods.GoodsId_Skin_1 + i) < 1) {
+      //                     var c = i + 1;
+      //                     if (n && (2 == c || 9 == c || 10 == c || 1 == c)) continue;
+      //                     o.push(c);
+      //                 }
+      //             }
+      //             o.length > 0 && ((c = o[Math.floor(Math.random() * o.length)]), e.gameLogic.changeSkin(c));
+      //         } else u.default.showToast("需要看完视频才能获得皮肤试用哦！");
+      //     },
+      //     function () {
+      //         u.default.showToast("暂无广告");
+      //     }
+      // );
     }, t.prototype.guide = function () {
       this.gameLogic.hideHint();
     }, t.prototype.win = function (e) {
+      console.log("成功");
       var t = this;
       s.Core.PlatformCtrl.stopRecord(!l.AllGameDatas.IS_HJ), function () {
         s.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_end_aqqq), s.Core.AudioManager.playLocalEffect(d.AQQQ_BUNDLE_NAMES.COMMON, "audio/success");
@@ -88,6 +119,12 @@ var a = e("LyConcealAdConfig"),
           i = e.detail.pos;
         t.heart.node.setPosition(t.gameLogic.node.convertToNodeSpaceAR(i)), t.heart.node.active = !0, t.scheduleOnce(function () {
           t.winNode.active = !0;
+          var caidaiAni = this.caidai.getComponent(sp.Skeleton);
+          caidaiAni.setAnimation(0, "idle1", false);
+          caidaiAni.addAnimation(0, "idle2", true);
+          var skeleton = this.winRole.getComponent(sp.Skeleton);
+          skeleton.setAnimation(0, "shengli1", false);
+          skeleton.addAnimation(0, "shengli2", true);
           try {
             cc.find("win/z", t.node).getComponent(cc.Animation).play();
             for (var e = cc.find("win/z/kuan/win_fenshu_bg", t.node), i = e.getChildByName("stars"), c = 0; c < o; c++) {
@@ -97,13 +134,27 @@ var a = e("LyConcealAdConfig"),
           } catch (a) {
             console.log(a);
           }
-        }, 1.2), t.submitScore(), t.doubleHandle = function () {
-          s.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.all_video, function (e) {
-            e ? (p.AqqqGameGoods.addGoodsNum(p.AqqqGameGoods.GoodsId_Gold, n), u["default"].showToast("已获得奖励!")) : u["default"].showToast("需要看完视频才能获得奖励哦！");
-          }, function () {
-            u["default"].showToast("暂时没有视频哦");
-          }), t.doubleHandle = null;
-        };
+        }, 1.2), setTimeout(function () {
+          subGame.showInter(function (isShowed) {
+            console.log("播放插屏" + isShowed);
+          }, " ");
+        }, 1700);
+        t.submitScore();
+        // (t.doubleHandle = function () {
+        //     s.Core.PlatformCtrl.openConcealAd(
+        //         a.LyConcealAdConfig.all_video,
+        //         function (e) {
+        //             e
+        //                 ? (p.AqqqGameGoods.addGoodsNum(p.AqqqGameGoods.GoodsId_Gold, n),
+        //                   u.default.showToast("已获得奖励!"))
+        //                 : u.default.showToast("需要看完视频才能获得奖励哦！");
+        //         },
+        //         function () {
+        //             u.default.showToast("暂时没有视频哦");
+        //         }
+        //     ),
+        //         (t.doubleHandle = null);
+        // });
       }();
     }, t.prototype.hideWin = function () {
       this.winNode.active = !1, this.heart.resetSystem(), this.heart.node.active = !1;
@@ -119,7 +170,9 @@ var a = e("LyConcealAdConfig"),
     }, t.prototype.doubleGet = function () {
       s.Core.PlatformCtrl.isAdReady(r.AD_NAME.VIDEO) && this.doubleHandle && this.doubleHandle();
     }, t.prototype.fail = function () {
-      s.Core.PlatformCtrl.stopRecord(!l.AllGameDatas.IS_HJ), s.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_end_aqqq), s.Core.AudioManager.playLocalEffect(d.AQQQ_BUNDLE_NAMES.COMMON, "audio/fail"), this.failNode.getChildByName("lose_qiuzhu_bg").active = !1, this.failNode.active = !0, cc.find("fail/z", this.node).getComponent(cc.Animation).play();
+      console.log("失败");
+      // s.Core.PlatformCtrl.stopRecord(!l.AllGameDatas.IS_HJ),
+      s.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_end_aqqq), s.Core.AudioManager.playLocalEffect(d.AQQQ_BUNDLE_NAMES.COMMON, "audio/fail"), this.failNode.getChildByName("lose_qiuzhu_bg").active = !1, this.failNode.active = !0, cc.find("fail/z", this.node).getComponent(cc.Animation).play();
     }, t.prototype.hiedFail = function () {
       cc.find("fail/z", this.node).opacity = 0, this.failNode.getChildByName("lose_qiuzhu_bg").active = !0, this.failNode.active = !1;
     }, t.prototype.showPauseView = function () {
@@ -127,16 +180,28 @@ var a = e("LyConcealAdConfig"),
     }, t.prototype.hidePauseView = function () {
       s.Core.PlatformCtrl.resumeRecord(), this.pauseView.active = !1;
     }, t.prototype.backToHall = function () {
-      s.Core.PlatformCtrl.closeBanner(), s.Core.PlatformCtrl.stopRecord(!1), cc.director.loadScene("aqqqMain");
+      // s.Core.PlatformCtrl.closeBanner(),
+      s.Core.PlatformCtrl.stopRecord(!1), cc.director.loadScene("aqqqMain");
     }, t.prototype.restartGame = function (e) {
       e && s.Core.PlatformCtrl.stopRecord(!1), this.clear(), this.loadGame();
+    }, t.prototype.backHome = function () {
+      subGame.backHome();
     }, t.prototype.nextChapter = function () {
-      u["default"].currentLvlNum = (parseInt(u["default"].currentLvlNum) + 1).toString(), this.restartGame(null);
+      if (u["default"].currentLvlNum >= 120) {
+        u["default"].currentLvlNum = 0;
+      }
+      u["default"].currentLvlNum += 1;
+      subGame.saveLevel("LOVEBALLS", u["default"].currentLvlNum);
+      // cc.sys.localStorage.setItem("lastLevel",parseInt(u.default.currentLvlNum) + 1);
+      // (u.default.currentLvlNum = (parseInt(u.default.currentLvlNum) + 1).toString()), 
+      this.restartGame(null);
     }, t.prototype.loadGame = function () {
       var e = this;
-      this.title.string = u["default"].currentLvlNum, setTimeout(function () {
-        s.Core.PlatformCtrl.openRecord();
-      }, 100), s.Core.ResLoader.load(d.AQQQ_BUNDLE_NAMES.MAP, "chapter/blockLayer" + u["default"].currentLvlNum, function (t) {
+      this.title.string = "LV " + u["default"].currentLvlNum,
+      // setTimeout(function () {
+      //     s.Core.PlatformCtrl.openRecord();
+      // }, 100),
+      s.Core.ResLoader.load(d.AQQQ_BUNDLE_NAMES.MAP, "chapter/blockLayer" + u["default"].currentLvlNum, function (t) {
         var o = cc.instantiate(t);
         e.gameLogic.setBlockLayer(o);
       }, cc.Prefab), "1" == u["default"].currentLvlNum && (this.gameLogic.enableHint = !0, this.gameLogic.showHint(), cc.find("guide", this.node).active = !0);
@@ -146,7 +211,7 @@ var a = e("LyConcealAdConfig"),
       for (var e = 1; e < p.AqqqGameGoods.GoodsId_Chapter.length; e++) {
         p.AqqqGameGoods.getGoodsNum(p.AqqqGameGoods.GoodsId_Chapter[e]);
       }
-    }, c([g(f["default"])], t.prototype, "gameLogic", void 0), c([g(cc.Node)], t.prototype, "pauseView", void 0), c([g(cc.Node)], t.prototype, "winNode", void 0), c([g(cc.Node)], t.prototype, "failNode", void 0), c([g(cc.Label)], t.prototype, "title", void 0), c([g(cc.ParticleSystem)], t.prototype, "heart", void 0), c([g(cc.Node)], t.prototype, "game_icon_bgSkin", void 0), c([g(cc.Node)], t.prototype, "game_shuzi_bg", void 0), c([g(cc.Node)], t.prototype, "ttVideoIcon", void 0), c([y], t);
+    }, c([g(f["default"])], t.prototype, "gameLogic", void 0), c([g(cc.Node)], t.prototype, "pauseView", void 0), c([g(cc.Node)], t.prototype, "winNode", void 0), c([g(cc.Node)], t.prototype, "failNode", void 0), c([g(sp.Skeleton)], t.prototype, "winRole", void 0), c([g(sp.Skeleton)], t.prototype, "failRole", void 0), c([g(sp.Skeleton)], t.prototype, "caidai", void 0), c([g(cc.Label)], t.prototype, "title", void 0), c([g(cc.ParticleSystem)], t.prototype, "heart", void 0), c([g(cc.Node)], t.prototype, "game_icon_bgSkin", void 0), c([g(cc.Node)], t.prototype, "game_shuzi_bg", void 0), c([g(cc.Node)], t.prototype, "ttVideoIcon", void 0), c([y], t);
   }(cc.Component);
 o["default"] = q;
 

@@ -66,7 +66,7 @@ var a = t("LyConcealAdConfig"),
                 }),
                 (e.prototype.onEnable = function () {
                     s.default.on(p.HallConfigs.EVENT_NAMES.GAME_BEGIN, this.enterLoadGame, this),
-                        c.Core.PlatformCtrl.closeBanner(),
+                        // c.Core.PlatformCtrl.closeBanner(),
                         c.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_main);
                 }),
                 (e.prototype.onDisable = function () {

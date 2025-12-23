@@ -68,7 +68,7 @@ var a = e("AqqqCommon"),
                     ) {
                         var o = new cc.Event.EventCustom("unlock", !0);
                         (o.detail = this.node), this.node.dispatchEvent(o);
-                    } else a.default.showToast("没有足够的金币");
+                    } else a.default.showToast("Not enough coins");
                 }),
                 (t.prototype.start = function () {}),
                 r([d], t)

@@ -47,7 +47,7 @@ var a = cc._decorator,
     l = (function (e) {
         function t() {
             var t = (null !== e && e.apply(this, arguments)) || this;
-            return (t.color = cc.color(0, 0, 0).fromHEX("#fce302")), (t.graphics = null), t;
+            return (t.color = cc.color(0, 0, 0).fromHEX("#FFCF98")), (t.graphics = null), t;
         }
         return (
             i(t, e),

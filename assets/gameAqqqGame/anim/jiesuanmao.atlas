@@ -1,0 +1,118 @@
+
+jiesuanmao.png
+size: 647,1013
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+common_Banner_purple
+  rotate: true
+  xy: 172, 349
+  size: 662, 168
+  orig: 686, 175
+  offset: 12, 7
+  index: -1
+common_Banner_red
+  rotate: true
+  xy: 2, 349
+  size: 662, 168
+  orig: 686, 175
+  offset: 12, 7
+  index: -1
+hx1
+  rotate: true
+  xy: 535, 575
+  size: 232, 70
+  orig: 232, 70
+  offset: 0, 0
+  index: -1
+l1
+  rotate: false
+  xy: 342, 323
+  size: 203, 125
+  orig: 203, 125
+  offset: 0, 0
+  index: -1
+st1
+  rotate: false
+  xy: 304, 137
+  size: 177, 184
+  orig: 177, 184
+  offset: 0, 0
+  index: -1
+t1
+  rotate: false
+  xy: 2, 50
+  size: 300, 297
+  orig: 300, 297
+  offset: 0, 0
+  index: -1
+wa1
+  rotate: false
+  xy: 304, 8
+  size: 223, 127
+  orig: 223, 127
+  offset: 0, 0
+  index: -1
+wb1
+  rotate: true
+  xy: 535, 809
+  size: 202, 103
+  orig: 202, 103
+  offset: 0, 0
+  index: -1
+wt1
+  rotate: true
+  xy: 342, 450
+  size: 561, 191
+  orig: 563, 193
+  offset: 1, 1
+  index: -1
+youy1
+  rotate: false
+  xy: 563, 223
+  size: 44, 42
+  orig: 46, 44
+  offset: 1, 1
+  index: -1
+ys1
+  rotate: false
+  xy: 529, 21
+  size: 72, 136
+  orig: 72, 136
+  offset: 0, 0
+  index: -1
+yt1
+  rotate: false
+  xy: 563, 267
+  size: 82, 133
+  orig: 82, 133
+  offset: 0, 0
+  index: -1
+yz1
+  rotate: false
+  xy: 2, 2
+  size: 257, 46
+  orig: 259, 48
+  offset: 1, 1
+  index: -1
+zs1
+  rotate: false
+  xy: 483, 159
+  size: 78, 162
+  orig: 78, 162
+  offset: 0, 0
+  index: -1
+zt1
+  rotate: false
+  xy: 535, 454
+  size: 82, 119
+  orig: 82, 119
+  offset: 0, 0
+  index: -1
+zuoy1
+  rotate: false
+  xy: 547, 402
+  size: 53, 50
+  orig: 55, 52
+  offset: 1, 1
+  index: -1

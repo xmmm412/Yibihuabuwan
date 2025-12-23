@@ -55,16 +55,18 @@ var a = e("AqqqCommon"),
                 i(t, e),
                 (t.prototype.start = function () {}),
                 (t.prototype.touchEnd = function () {
+                    console.log("进入游戏");
                     if (
                         (r.AqqqGameSound.playButtonEffect(),
                         Math.floor(parseInt(this.node.name) / 1e3) != a.default.LOCKED)
                     ) {
+                        console.log("Element的name",this.node.name);
                         var e = new cc.Event.EventCustom("elementClick", !0);
                         return (
                             (e.detail = (parseInt(this.node.name) % 1e3).toString()), void this.node.dispatchEvent(e)
                         );
                     }
-                    a.default.showToast("关卡未解锁!");
+                    a.default.showToast("Level locked!");
                 }),
                 c([l], t)
             );

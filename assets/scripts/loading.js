@@ -47,6 +47,8 @@ var a = e("AllGameConfigs"),
     l = e("LoadBundleConfigs"),
     u = e("AllGameDatas"),
     f = e("LyConcealAdConfig"),
+    // g = e("AqqqCommon"),
+    // w = e("AqqqGameSound"),
     d = cc._decorator,
     p = d.ccclass,
     h = d.property;
@@ -72,6 +74,12 @@ var _ = (function (e) {
         i(t, e),
         (t.prototype.onLoad = function () {
             (this._step = 0), (this.m_Loaded_rate = 0), (this.m_nowRate = 0);
+            // subGame.getLevel("LOVEBALLS",(levelCount)=>
+            //                 {
+            //                     g.default.currentLvlNum=levelCount;
+            //                 })
+            // g.default.currentLvlNum=1;
+            // w.AqqqGameSound.init();
         }),
         (t.prototype.start = function () {
             this.setProgress(l.LoadBundleConfigs.LOAD_RATE.BEGIN, 1, 1),
@@ -106,9 +114,11 @@ var _ = (function (e) {
                     break;
                 case 6:
                     var e = this._allConfig.PRELOAD_FILLS;
+                    console.log("场景",this._allConfig.BEGIN_SCENE);
                     cc.director.loadScene(this._allConfig.BEGIN_SCENE, function () {
                         c.ResLoader.initResLoader(e);
                     });
+                    // cc.director.loadScene("aqqqGame");
             }
         }),
         (t.prototype.initDatas = function () {

@@ -176,13 +176,60 @@ var a = cc._decorator,
     ),
     u = (function (e) {
         function t() {
-            return (null !== e && e.apply(this, arguments)) || this;
+            var _this = (null !== e && e.apply(this, arguments)) || this;
+            // _this.timeoutTimer = null;
+            // _this.isTiming = false;
+            // _this.TIMEOUT_SECONDS = 30;
+            return _this;
         }
         return (
             i(t, e),
-            (t.prototype.start = function () {}),
+            // (t.prototype.startTimer=function(){
+            //     if (this.isTiming) return;
+                
+            //     this.isTiming = true;
+            //     console.log("计时器启动，30秒后未通关则判定失败");
+            //     this.timeoutTimer = setTimeout(() => {
+            //         this.handleTimeoutFail();
+            //     }, this.TIMEOUT_SECONDS * 1000);
+            // }),
+            // (t.prototype.clearTimer = function () {
+            //     if (this.timeoutTimer) {
+            //         clearTimeout(this.timeoutTimer);
+            //         this.timeoutTimer = null;
+            //     }
+            //     this.isTiming = false;
+            //     console.log("计时器已清空");
+            // }),
+            // (t.prototype.handleTimeoutFail = function () {
+            //     console.log("30秒超时，判定失败！");
+            //     this.isTiming = false;
+
+            //     // 关闭物理引擎（和原有失败逻辑保持一致）
+            //     cc.director.getPhysicsManager().enabled = !1;
+
+            //     // 重置笔画数（和原有失败逻辑保持一致）
+            //     s.default.drawTaken = 0;
+
+            //     // 派发失败事件（复用原有失败事件逻辑）
+            //     var failEvent = new cc.Event.EventCustom("fail", !0);
+            //     // 补充失败事件的detail（和原有逻辑对齐，无奖励则设为0）
+            //     failEvent.detail = {
+            //         star: 0,
+            //         gold: 0,
+            //         pos: this.node.parent.convertToWorldSpaceAR(cc.v2(this.node.x, this.node.y))
+            //     };
+            //     // 延迟派发事件（和原有失败逻辑的延迟保持一致）
+            //     setTimeout(() => {
+            //         this.node.dispatchEvent(failEvent);
+            //     }, 1500);
+            // }),
+            (t.prototype.start = function () {
+                // this.startTimer();
+            }),
             (t.prototype.onBeginContact = function (e, t, o) {
                 if ("ball2" == o.node.name) {
+                    // this.clearTimer();
                     cc.log("WIN!!!"), (s.default.deathOnARoll = 0);
                     var n = l.AqqqGameGoods.getGoodsNum(
                             l.AqqqGameGoods.GoodsId_Chapter[parseInt(s.default.currentLvlNum)]
@@ -270,12 +317,30 @@ var a = cc._decorator,
                     }),
                         this.node.dispatchEvent(r);
                 }
+                // else if(s.default.drawTaken>=5)
+                // {
+                //     console.log("失败");
+                //     var r = new cc.Event.EventCustom("fail", !0);
+                //     (r.detail = {
+                //         star: a,
+                //         gold: i - c,
+                //         pos: this.node.parent.convertToWorldSpaceAR(
+                //             cc.v2((this.node.x + o.node.x) / 2, (this.node.y + o.node.y) / 2)
+                //         )
+                //     }),
+                //     s.default.drawTaken=0;
+                //     setTimeout(() => {
+                //         this.node.dispatchEvent(r);
+                //     }, 1500);    
+                // }
                 ("dieBlock" != o.node.name && "laser" != o.node.name) ||
                     ("laser" == o.node.name && (this.node.active = !1),
                     "ball1" == this.node.name || this.node.name,
+                    // this.clearTimer(),
                     this.node.dispatchEvent(new cc.Event.EventCustom("fail", !0)),
                     (cc.director.getPhysicsManager().enabled = !1));
-            }),
+            }
+        ),
             c([r], t)
         );
     })(cc.Component);

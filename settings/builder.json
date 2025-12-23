@@ -1,0 +1,66 @@
+{
+  "title": "Yibihuabuwan",
+  "packageName": "org.cocos2d.demo",
+  "startScene": "5d63faed-6760-4938-8d74-1d91f4b8dc2b",
+  "excludeScenes": [
+    "7d9e88ed-c5f1-48f1-b4cc-e1e21f47d07f",
+    "2d2f792f-a40c-49bb-a189-ed176a246e49",
+    "bd61abd7-faed-4098-a52e-acbe6fd187a1",
+    "896dd543-d5e7-4205-874c-4948c296cf8a",
+    "3121224d-7be1-402f-8bb9-a9cc56b9fd80",
+    "e531ddd5-fafd-44a4-ad03-b28ab1b345b1"
+  ],
+  "orientation": {
+    "landscapeRight": true,
+    "landscapeLeft": true,
+    "portrait": false,
+    "upsideDown": false
+  },
+  "webOrientation": "auto",
+  "inlineSpriteFrames": true,
+  "inlineSpriteFrames_native": true,
+  "mainCompressionType": "default",
+  "mainIsRemote": false,
+  "optimizeHotUpdate": false,
+  "md5Cache": true,
+  "nativeMd5Cache": true,
+  "encryptJs": true,
+  "xxteaKey": "18b8e2a0-1552-42",
+  "zipCompressJs": true,
+  "fb-instant-games": {},
+  "android": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "ios": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "ios_enable_jit": true
+  },
+  "mac": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "width": 1280,
+    "height": 720
+  },
+  "win32": {
+    "REMOTE_SERVER_ROOT": "",
+    "width": 1280,
+    "height": 720
+  },
+  "android-instant": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "pathPattern": "",
+    "scheme": "https",
+    "host": "",
+    "skipRecord": false,
+    "recordPath": ""
+  },
+  "openharmony": {
+    "packageName": "com.cocos.openharmony",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "appBundle": false,
+  "agreements": {}
+}

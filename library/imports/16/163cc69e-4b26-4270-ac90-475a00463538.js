@@ -54,7 +54,9 @@ var a = t("LyConcealAdConfig"),
     return n(e, t), e.prototype.onLoad = function () {}, e.prototype.start = function () {
       this.showHall(), c.Core.AudioManager.playLocalMusic(f.BUNDLE_NAMES.COMMON, "Common/audio/hallBGM");
     }, e.prototype.onEnable = function () {
-      s["default"].on(p.HallConfigs.EVENT_NAMES.GAME_BEGIN, this.enterLoadGame, this), c.Core.PlatformCtrl.closeBanner(), c.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_main);
+      s["default"].on(p.HallConfigs.EVENT_NAMES.GAME_BEGIN, this.enterLoadGame, this),
+      // c.Core.PlatformCtrl.closeBanner(),
+      c.Core.PlatformCtrl.openConcealAd(a.LyConcealAdConfig.enter_main);
     }, e.prototype.onDisable = function () {
       s["default"].off(p.HallConfigs.EVENT_NAMES.GAME_BEGIN, this.enterLoadGame, this);
     }, e.prototype.enterLoadGame = function (t) {
